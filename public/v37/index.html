@@ -1,0 +1,31 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Помпеи 79 · Интерьеры V37</title><script defer src="../assets/reference69.js?v=58.0"></script><style>html{overflow-x:hidden}body article *{overflow-wrap:anywhere;min-width:0}body svg{max-width:100%}.lang69{z-index:10000;display:flex;position:fixed;bottom:8px;left:10px;background:#1f211ff2;border:1px solid #f1e4c145;gap:0;padding:2px;border-radius:1.5rem}.lang69 button[data-language69]{font:600 14px/1 system-ui,sans-serif;display:inline-flex;align-items:center;justify-content:center;padding:0;min-width:37px;height:33px;color:#fff8f1;background:transparent;border:0;border-radius:2rem;cursor:pointer}.lang69 button[data-language69][aria-pressed=true]{color:#241813;background:#f0dcaf}</style>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:30px 4vw 64px;max-width:1190px;font:16px/1.5 system-ui;background:#171515;color:#f7eddd}header,nav,.view{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between;color:#e1ac83;letter-spacing:.13em;font:15px Georgia}a{color:#edbb91}h1,h2{font:normal clamp(32px,5vw,58px)/1.05 Georgia;margin:42px 0 14px}h2{font-size:26px;margin-top:20px}p{max-width:78ch;color:#d0bfb3;margin:10px 0 20px}button{font:inherit;border:1px solid #635249;border-radius:5px;background:transparent;color:inherit;padding:8px 15px;cursor:pointer}button[aria-pressed=true]{color:#211711;background:#efc199;border-color:#efc199}figure{margin:0;flex:1;min-width:0}img{display:block;width:100%;aspect-ratio:1.5;background:#272320}figcaption{margin-bottom:6px;color:#e8c8a6}nav{padding:12px 0}#stops button{font-size:14px}footer{border-top:1px solid #56443b;padding-top:18px;color:#bda99b;font-size:14px} @media(max-width:720px){.view{display:block}figure+figure{margin-top:9px}h1{margin-top:24px}button{padding:6px 10px}body{padding-top:20px}}
+</style>
+<header>POMPEII 79 · V37 <a href="../?v=37">В город →</a></header>
+<h1>Как читать план дома</h1>
+<p>Выберите адрес и участок пути. Чтобы сравнить обстановку с контурами помещений P-LOD, откройте дом в игре и войдите с улицы. Клавиша Q скрывает и возвращает план.</p>
+<nav id="houses" aria-label="Адрес"></nav>
+<div class="view"><figure><figcaption>V36</figcaption><img id="before" alt="До изменений"></figure><figure><figcaption>V37</figcaption><img id="after" alt="После изменений"></figure></div>
+<nav id="stops" aria-label="Участок пути"></nav><h2 id="title"></h2><p id="note"></p>
+<p><a id="enter" href="/">Войти с планом →</a></p>
+<h2>Обстановка комнат</h2>
+<div class="view"><figure><img src="set0.jpg" alt="Рабочий стол в кожевне"><figcaption>I.5.2 · рабочий стол с кожей</figcaption></figure><figure><img src="set1.jpg" alt="Сервировка в комнате x"><figcaption>VIII.2.39 · стол в помещении x</figcaption></figure></div>
+<p>Оба интерьера условны. В <a href="https://pompeiiinpictures.com/pompeiiinpictures/R1/1%2005%2002%20p1.htm">описании I.5.2</a> упоминается кожевня. В <a href="https://www.pompeiiinpictures.com/pompeiiinpictures/R8/8%2002%2039%20p2.htm">описании VIII.2.39</a> помещение x отнесено к столовым. Источники не устанавливают вид и точное положение этих столов.</p>
+<footer>В V37 у 5 025 автоматически созданных проёмов упрощена отделка. Непрерывная граница помещения сама по себе не доказывает наличие двери или глухой стены. Все маршруты сохранены в игровой модели. Сцены сняты в локальных сборках при 480 × 320.<p><a href="../v36/">Сравнение V35 и V36</a> · <a href="../credits.html">Источники проекта</a></p></footer>
+<script>
+const names=['VI.5.3','III.2.1','V.2.i','VIII.2.39','I.5.2'],notes=[
+'В средней части пути виден ряд дверей. В V37 часть деревянных коробок заменена простыми откосами. Само расположение проходов остаётся гипотезой.',
+'Вид назад показывает переходы между помещениями. Нумерация в фотокаталогах и P-LOD может различаться. Мебель в игре не устанавливает назначение комнаты.',
+'Сравните толщину боковин и границы окрашенной штукатурки. Там, где генератор поставил дверь на непрерывной линии плана, проход оставлен открытым.',
+'У игрового входа контуры комнат отсутствуют. Здание многоуровневое. В игре этажи пока не разделены. На плане можно проследить, где начинаются помещения v, w и x.',
+'Кожевенная мастерская. Гончарные и ткацкие принадлежности заменены рабочими столами с кожей. Расположение столов условно.'];
+let house=0,step=0;
+const el=id=>document.getElementById(id);
+function menu(id,items,cur,select){el(id).replaceChildren(...items.map((name,i)=>{const b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',i===cur);b.onclick=()=>{select(i);show();el(id).children[i].focus({preventScroll:true})};return b}))}
+function show(){
+menu('houses',names,house,i=>house=i);menu('stops',['Вход','Середина','В глубине','Вид назад'],step,i=>step=i);
+for(const [id,code] of [['before','x'],['after','y']])el(id).src=code+house+step+'.jpg';
+el('enter').href='../?v=37&plan=1&house='+names[house];el('title').textContent=names[house];el('note').textContent=notes[house]}
+show()
+</script></html>

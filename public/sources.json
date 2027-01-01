@@ -1,0 +1,1235 @@
+{
+ "version": "Pompeii Master 1.5",
+ "records": [
+  [
+   "V14-SCRIPTA",
+   "Pompeii 79 · Стены и голоса",
+   "edition.json",
+   "CC BY-SA 4.0",
+   "Оригиналы EDCS сохранены. Разметка, русские переводы и частичные чтения подготовлены для игры по изданию. Объёмные сосуды, таблички и другие подставки показывают материал условно. Точный тип предмета по одному материалу не устанавливается."
+  ],
+  [
+   "V13-READ",
+   "Pompeii 79 · Русские чтения по EDCS и CIL IV",
+   "edition.json",
+   "CC BY-SA 4.0",
+   "Переводы, разбор отдельных слов, передача имён и пересчёт дат. Редакция V13 сочетает авторские чтения и обработку по словарям и формулам. Текст источника сохранён. Статус перевода указывает на охват, научная сверка всей коллекции не проводилась."
+  ],
+  [
+   "V13-AMPHORA",
+   "Museo Galileo · Amphora",
+   "https://exhibits.museogalileo.it/vinum/object/Amphora_n05.html",
+   "Справочный источник",
+   "Контекст надписей на амфорах."
+  ],
+  [
+   "V13-GARUM",
+   "Pompeii in Pictures · House of Aulus Umbricius Scaurus",
+   "https://www.pompeiiinpictures.eu/R7/7%2016%2015.htm",
+   "Справочный источник",
+   "Маркировка рыбного соуса Скавра."
+  ],
+  [
+   "V12-STREETS",
+   "J. Hartnett · The Roman Street",
+   "https://www.cambridge.org/core/books/abs/roman-street/in-and-the-out-streetside-benches-and-urban-society/AFBD531D1922FAF8F3916E83686FC287",
+   "Справочный источник",
+   "Скамьи у фасадов и разделение частного и уличного пространства."
+  ],
+  [
+   "V12-TRAFFIC",
+   "E. E. Poehler · The Traffic Systems of Pompeii",
+   "https://academic.oup.com/book/7089",
+   "Справочный источник",
+   "Следы движения на дорожном покрытии. Положение переходов, колей и желобов в игре рассчитано по плану, не является археологической привязкой."
+  ],
+  [
+   "V12-PEOPLE",
+   "E.-M. Viitanen, H. Ynnilä · Patrons and Clients in Roman Pompeii",
+   "https://www.sarks.fi/masf/masf_2/SLT_10_Viitanen_Ynnila.pdf",
+   "Справочный источник",
+   "Улицы с разной интенсивностью движения. Численность и маршруты людей в игре условны."
+  ],
+  [
+   "V12-SOLES",
+   "Pompeii 79 · Walking and running",
+   "sound/soles.mp3",
+   "Звук для игры",
+   "Эффекты сандалий созданы в Sound, отредактированы для игры. Фильтры для различных поверхностей добавлены в движке."
+  ],
+  [
+   "V11-ARENA",
+   "Parco archeologico di Pompei · Amphitheatre",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=34",
+   "Справочный источник",
+   "Расписной парапет и трибуны. Тент, убранство арены, зрители и бой — интерпретация."
+  ],
+  [
+   "V11-THEATRE",
+   "Parco archeologico di Pompei · Large Theatre and Odeon",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=113",
+   "Справочный источник",
+   "Форма театров и назначение Одеона. Актёры, одежда и декорации придуманы для игры."
+  ],
+  [
+   "V11-BATHS",
+   "Parco archeologico di Pompei · Forum and Stabian Baths",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=89",
+   "Справочный источник",
+   "См. также с. 95. Модель сокращена, Форумские термы смещены на 6,5 м. Орнамент и краски условны."
+  ],
+  [
+   "V11-TALI",
+   "J. Paul Getty Museum · Tali and Tesserae",
+   "https://www.getty.edu/education/college/ancient_rome_at_home/pdf/tali_tesserae_game.pdf",
+   "Справочный источник",
+   "Четыре косточки, грани 1, 3, 4, 6 и бросок Венеры. Закрепление и три попытки — правила игры Pompeii 79."
+  ],
+  [
+   "V10-V",
+   "Parco archeologico di Pompei · The Regio V Excavations",
+   "https://pompeiisites.org/wp-content/uploads/REGIO-V-EXCAVATIONS-ENG.pdf",
+   "Справочный источник",
+   "В раскопанной части выявлены дома и переулки. Условные кварталы не получили подлинных адресов."
+  ],
+  [
+   "V10-JUPITER",
+   "Parco archeologico di Pompei · Temple of Jupiter",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=87",
+   "Справочный источник",
+   "Святилище Юпитера, высокая база, триада, конные монументы и мозаика. Формы фигур и колорит условны."
+  ],
+  [
+   "V10-APOLLO",
+   "Parco archeologico di Pompei · Sanctuary of Apollo",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=83",
+   "Справочный источник",
+   "Опорный план в игре взят из P-LOD."
+  ],
+  [
+   "V10-LARES",
+   "Parco archeologico di Pompei · Sanctuary of the Public Lares",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=92",
+   "Справочный источник",
+   "Двор и апсиды. Посвящение обсуждается."
+  ],
+  [
+   "V10-GENIUS",
+   "Parco archeologico di Pompei · Temple of Genius Augusti",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=93",
+   "Справочный источник",
+   "Архитектура и предполагаемое посвящение."
+  ],
+  [
+   "V10-ISIS",
+   "Parco archeologico di Pompei · Temple of Isis",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=117",
+   "Справочный источник",
+   "Святилище Исиды и его расположение."
+  ],
+  [
+   "V10-FAUN",
+   "Parco archeologico di Pompei · House of the Faun",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=56",
+   "Справочный источник",
+   "Экседра между двумя перистилями и сюжет мозаики. В игре авторская стилизация."
+  ],
+  [
+   "V10-VETTII",
+   "Parco archeologico di Pompei · House of the Vettii",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=66",
+   "Справочный источник",
+   "Сад, фонтаны, фриз амуров. Изображения нарисованы для игры."
+  ],
+  [
+   "V9-SIGNS",
+   "E.-M. Viitanen · Painting Signs in Ancient Pompeii",
+   "https://doi.org/10.71390/arctos.110093",
+   "Справочный источник",
+   "Выборочная побелка под объявлениями и наложение слоёв."
+  ],
+  [
+   "V9-STYLUS",
+   "R. Benefiel · Scribbling through History",
+   "https://ancientgraffiti.org/about/wp-content/uploads/ScribblingthruHistory_Benefiel_excerpts.pdf#page=6",
+   "Справочный источник",
+   "Граффити на штукатурке."
+  ],
+  [
+   "V9-FLOORS",
+   "Parco archeologico di Pompei · Regio V",
+   "https://pompeiisites.org/wp-content/uploads/REGIO-V-EXCAVATIONS-ENG.pdf#page=6",
+   "Справочный источник",
+   "Полы с вкраплениями. Распределение рисунков в игре условно."
+  ],
+  [
+   "V9-ROOTS",
+   "Parco archeologico di Pompei · Regio V, gardens",
+   "https://pompeiisites.org/en/press-kit-en/discoveries-continue-at-the-regio-v-site/",
+   "Справочный источник",
+   "Следы корней в саду."
+  ],
+  [
+   "V9-ROSE",
+   "Parco archeologico di Pompei · The ancient rose of Pompeii",
+   "https://pompeiisites.org/en/projects/the-ancient-rose-of-pompeii/",
+   "Справочный источник",
+   "Садовые розы. Конкретные посадки в игре условны."
+  ],
+  [
+   "V8-WHEELS",
+   "Eric E. Poehler · The Traffic Systems of Pompeii",
+   "https://academic.oup.com/book/7089",
+   "Справочный источник",
+   "Движение повозок, переходные камни и следы на покрытиях. Маршрут, повозка, груз и упряжка в игре условны."
+  ],
+  [
+   "V8-VENUS",
+   "Charlotte R. Potts · The Art of Piety and Profit at Pompeii",
+   "https://ora.ox.ac.uk/objects/uuid%3A0ae03255-41e4-43b4-abb4-f91326d66aed/files/m044425db4185a69743c56c037a8ebce8#page=2",
+   "Справочный источник",
+   "Мотивы росписей IX.7.1 и амфор IX.11.4. Собственные рисунки. Текст HELVIVM AED и номер учитываются по EDCS-24300804. Точная позиция условна."
+  ],
+  [
+   "V8-AWNING",
+   "Pompeii in Pictures · IX.11.8",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R9/9%2011%2008.htm",
+   "Справочный источник",
+   "Ориентир для навеса. Современные фотографии не использованы как текстуры."
+  ],
+  [
+   "V8-FULLONICA",
+   "Parco archeologico di Pompei · Fullonica of Stephanus",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=16",
+   "Справочный источник",
+   "Назначение I.6.7. Процессы и размещение предметов показаны условно."
+  ],
+  [
+   "V8-BAKERY",
+   "Parco archeologico di Pompei · Bakery",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=98",
+   "Справочный источник",
+   "Типологическая аналогия для оборудования. Игровая печь не воспроизводит обмеры конкретной находки."
+  ],
+  [
+   "V8-DINING",
+   "Parco archeologico di Pompei · Along the streets of Pompeii",
+   "https://pompeiisites.org/en/pompeii-map/analysis/along-the-streets-of-pompeii/",
+   "Справочный источник",
+   "Три ложа и кабинет. Выбор комнат, детали и цвета в игре условны."
+  ],
+  [
+   "VII.14",
+   "Parco archeologico di Pompei · Shops",
+   "https://pompeiisites.org/en/excavations-plan-en/shops/",
+   "Справочный источник",
+   "Двухэтажная застройка на Виа дель Аббонданца. Прилавок со встроенными сосудами в лавке № 1. Товары, галереи и убранство показаны условно."
+  ],
+  [
+   "ODEON",
+   "Parco archeologico di Pompei · A Guide to the Pompeii Excavations, Small Theatre",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=115",
+   "Справочный источник",
+   "Крытый театр. Форма кровли, её конструкция, цвет и детали фасада в игре гипотетические."
+  ],
+  [
+   "FAUN-STYLE",
+   "Wall paintings through the ages · the Roman period",
+   "https://doi.org/10.1007/s12520-021-01411-3",
+   "Справочный источник",
+   "Декор первого стиля и ярус полуколонн в атрии. Размеры, цвет и распространение мотива по соседним помещениям условны."
+  ],
+  [
+   "VI.12.2",
+   "Parco archeologico di Pompei · A Guide to the Pompeii Excavations, House of the Faun",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=56",
+   "Справочный источник",
+   "HAVE, цветные треугольники у входа, статуэтка, два атрия и два перистиля. Модели авторские."
+  ],
+  [
+   "STREET-V5",
+   "Pompeii in Pictures · свидетельства о фасадах",
+   "https://www.pompeiiinpictures.com/",
+   "Справочный источник",
+   "107 сопоставлений по 35 адресам. Ссылки по записям в edition.json и pipeline/streets5.json. Фотографии не копировались."
+  ],
+  [
+   "PLOD-RDF",
+   "S. Heath, E. Poehler и Pompeii Linked Open Data",
+   "https://github.com/p-lod/p-lod-data",
+   "CC BY, версия в мастере не указана",
+   "Геометрия. Перепроекция WGS84 в UTM 33N, сдвиг, инверсия северной оси, упрощение контуров и устранение перекрытий. URN и исходные ссылки сохранены в entities.json."
+  ],
+  [
+   "PLOD-CSV",
+   "Pompeii Linked Open Data",
+   "https://github.com/p-lod/p-lod-csv",
+   "CC0 1.0",
+   "Имена, классы, идентификаторы, связи и указания сюжетов по комнатам из concepts_depicted_where.csv. Композиции и исполнение росписей авторские. Адреса по современной системе, известный вход не равен отдельному дому."
+  ],
+  [
+   "SDAM22",
+   "Petra Heřmánková, SDAM / Aarhus University. EDCS_text_cleaned_2022_09_12 v2.0, Epigraphische Datenbank Clauss-Slaby",
+   "https://doi.org/10.5281/zenodo.7072337",
+   "CC BY-SA 4.0, выпуск SDAM",
+   "Отбор place=Pompei и полей, связи CIL, тематические подсказки и собственный перевод части текстов. Сохранены чтения, включая редакционные скобки. Издание игры edition.json доступно на тех же условиях. Без фотографий и внешних партнёрских полей."
+  ],
+  [
+   "SDAM-GIT",
+   "SDAM, EDCS_ETL • источник региональной таблицы и лицензии",
+   "https://github.com/sdam-au/EDCS_ETL",
+   "CC BY-SA 4.0",
+   "Использован открытый архивный выпуск, не текущий сайт EDCS. Права редакций и изображений сторонних ресурсов на них не переносятся."
+  ],
+  [
+   "PIP",
+   "Jackie and Bob Dunn, Pompeii in Pictures",
+   "https://pompeiiinpictures.org/",
+   "Справочные ссылки на страницы домов",
+   "Проверка отдельных фактов местоположения. Изображения и современные тексты не воспроизводятся. Древние строки взяты из издания SDAM. Указан ориентир, положение на игровой стене условно."
+  ],
+  [
+   "CIL1871",
+   "K. Zangemeister, R. Schöne. Corpus Inscriptionum Latinarum IV, 1871",
+   "https://archive.org/details/inscriptionespari00zang",
+   "Общественное достояние",
+   "Лист n306 служит образцом для авторских контуров букв. Группы 1880–1904, 2414–2440, 2441–2457 и отдельные локаторы. Заголовки групп и сопоставление вариантов 1904, 2461, 2487. OCR использован для поиска, не для восстановления слов."
+  ],
+  [
+   "CIL1909",
+   "A. Mau. CIL IV Supplementum II, 1909",
+   "https://archive.org/details/inscriptionespar42zang",
+   "Общественное достояние",
+   "Исторические номера домов и микролокаторы, отдельные ссылки в карточках. Адресные кандидаты 1909 года не подтверждают место на плане."
+  ],
+  [
+   "BDC26",
+   "Parco Archeologico di Pompei, Bruits de couloir, 2026",
+   "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/bruits-de-couloir-shedding-new-light-on-ancient-graffiti/",
+   "Только отдельные факты, древние имена и ссылки",
+   "Группа Miccio из раздела 19, северная стена, опубликованный рисунок 7. Фотографии, редакторская разметка и переводы исключены."
+  ],
+  [
+   "PAP",
+   "Parco Archeologico di Pompei, E-Journal degli Scavi",
+   "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/",
+   "Только факты и короткие древние чтения",
+   "Связи с первоисточниками разделов 04 и 19 внутри карточек. Современные тексты и иллюстрации публикаций не включены."
+  ],
+  [
+   "SPP",
+   "Swedish Pompeii Project, Insula V.1",
+   "https://www.pompejiprojektet.se/insula-v-1/",
+   "Библиографическая ссылка и отдельные факты",
+   "Сверка отдельных древних номеров CIL с названиями комнат, сторонами стен и участками фасадов в V.1. Позиции букв и оформление условны. Без воспроизведения каталога и PDF."
+  ],
+  [
+   "PARK",
+   "Parco Archeologico di Pompei",
+   "https://pompeiisites.org/en/pompeii-map/analysis/along-the-streets-of-pompeii/",
+   "Историческая справка",
+   "Типология улиц и сооружений, без копирования иллюстраций."
+  ],
+  [
+   "MAU",
+   "August Mau. Pompeii, Its Life and Art, 1902",
+   "https://www.gutenberg.org/ebooks/42715",
+   "Историческая справка",
+   "Общие архитектурные аналогии. Рисунки и оформление издания не распространяются."
+  ],
+  [
+   "WATER",
+   "Samuli Simelius, Networks of Inequality, 2024",
+   "https://doi.org/10.5334/jcaa.116",
+   "CC BY 4.0",
+   "Исторический контекст терм и водоснабжения, без экспорта таблиц и координат."
+  ],
+  [
+   "STOREYS",
+   "D. M. Campanaro et al., A different storey, 2026",
+   "https://doi.org/10.30549/opathrom-19-2-17",
+   "CC BY 4.0, текст",
+   "Гипотеза второго этажа в комплексе V.1.22–27. Не использованы изображения."
+  ],
+  [
+   "COAST",
+   "Aiello et al., Marine Environments in Front of the Ancient City of Pompeii, 2024",
+   "https://doi.org/10.3390/land13081198",
+   "CC BY 4.0",
+   "Гипотеза близкого древнего берега. Точное положение порта не моделируется."
+  ],
+  [
+   "TEXTILE",
+   "Roman Textile Database и A. Ciccola et al., Dyes from the Ashes, 2020",
+   "https://doi.org/10.3390/molecules25061417",
+   "Статья CC BY 4.0, RTDB без экспорта",
+   "Лишь общие сведения о туниках, накидках, поясах и окраске. Пропорции, распределение цветов и действия жителей придуманы для игры."
+  ],
+  [
+   "VESUVIO",
+   "The Swedish Pompeii Project, Façade – Via del Vesuvio, с. 16–18",
+   "https://www.pompejiprojektet.se/fileadmin/user_upload/pompejiprojektet/inscriptions/Facade_Via_del_Vesuvio.pdf#page=16",
+   "Фактические сведения",
+   "3409 над 3408, белые буквы 3405 по чёрной штукатурке, параллельные упоминания имени Руфина. Связь трёх текстов в игре интерпретирована свободно."
+  ],
+  [
+   "TABERNA",
+   "Swedish Pompeii Project, V.1.19",
+   "https://www.pompejiprojektet.se/insula-v-1/documentation-of-insula-v-1/archive-main-documentation/v-119-taberna/",
+   "Фактические сведения",
+   "Ткани у лавки представляют одну из гипотез о её назначении. Источники для внешнего вида жителей и верхних этажей взяты из разделов 20, 22–25 мастера. Иллюстрации и таблицы не экспортированы."
+  ],
+  [
+   "VI1422",
+   "Pompeii in Pictures, Jackie and Bob Dunn, VI.14.22",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/r6/6%2014%2022.htm",
+   "Фактические сведения",
+   "Сторона улицы и учёт соседних пролётов. Ширина и оформление условны. Снимки не копировались."
+  ],
+  [
+   "THREE",
+   "Three.js authors, r180",
+   "https://threejs.org/",
+   "MIT",
+   "Открытая библиотека визуализации. Полный текст лицензии приложен."
+  ],
+  [
+   "53-TIASO",
+   "Зал с процессией · план и фрески",
+   "https://pompeiisites.org/wp-content/uploads/02_E-Journal_Lo-sguardo-della-baccante.-La-nuova-megalografia-di-II-Stile-a-tema-dionisiaco-nella-casa-del-Tiaso-IX-10-3-a-Pompei.pdf#page=4",
+   "План и описание. Права на оригинал у издателя.",
+   "Lo sguardo della baccante, 2025. Таблица 1 даёт привязку зала 50 к северному портику перистиля 30. Фигуры на стенах заново нарисованы для игры при помощи ImageGen. Расположение колонн следует плану, высота свода приблизительна."
+  ],
+  [
+   "53-BAGNO",
+   "Частные бани · помещения 44–48",
+   "https://pompeiisites.org/wp-content/uploads/01_E-Journal-2025-La-casa-come-palcoscenico.-Il-complesso-termale-e-conviviale-recentemente-scoperto-nellinsula-IX-10-a-Pompei.pdf#page=3",
+   "План и описание. Права на оригинал у издателя.",
+   "La casa come palcoscenico, 2025. По общему плану и обмерам размещены три крытых помещения и бассейн с колоннадой. В модели нет действующего отопления. Освещение и мебель реконструированы."
+  ],
+  [
+   "53-TROIA",
+   "Чёрный зал · сцены Троянского цикла",
+   "https://pompeiisites.org/wp-content/uploads/E-Journal-Guerra-di-Troia-4.pdf",
+   "План и описание. Права на оригинал у издателя.",
+   "Guerra di Troia, 2024. Отсюда взяты сюжеты и цвет стен. Картины с Еленой, Парисом, Аполлоном и Кассандрой созданы для игры при помощи ImageGen. Схема потолка и убранство условны."
+  ],
+  [
+   "53-TORRE",
+   "Башня дома Фиаса · варианты верхнего этажа",
+   "https://pompeiisites.org/wp-content/uploads/09_E-Journal-La-torre-della-casa-del-Tiaso.-Un-nuovo-progetto-di-ricerca-per-la-documentazione-e-la-ricostruzione-digitale-della-Pompei-perduta.pdf#page=32",
+   "План и описание. Права на оригинал у издателя.",
+   "La torre della casa del Tiaso, 2025, с. 20, 30–33. Каменный марш длиной 7,06 м ведёт к помещению 21. Дальнейший подъём показан по одному из предложенных вариантов. Крутизна, высота и детали верхней комнаты не установлены однозначно."
+  ],
+  [
+   "53-PANIS",
+   "Пекарня · план, печь и мельницы",
+   "https://pompeiisites.org/wp-content/uploads/E-Journal_8_08122023.pdf#page=3",
+   "План и описание. Права на оригинал у издателя.",
+   "Иовино и соавторы, 2023, рис. 1 и 6–9. В пекарне работали подневольные люди. В здании шёл ремонт. Конструкцию печи показывают снимки на с. 7. Формы жерновов, место хранения материалов и отделка адаптированы к масштабу игры."
+  ],
+  [
+   "53-FULL",
+   "Две мастерские на улице Нолы",
+   "https://pompeiisites.org/wp-content/uploads/E-Journal-Insula-10_def_2532024.pdf",
+   "План и описание. Права на оригинал у издателя.",
+   "Insula 10, 2024. Учитываются участки IX.10.1 и IX.10.2 и соседние помещения. Модель передаёт соседство производственных зон. Раскладка тканей и вид чанов условны."
+  ],
+  [
+   "53-BAR",
+   "Термополий в V.3 · план 2025 года",
+   "https://pompeiisites.org/wp-content/uploads/10_E-Journal-Manutenzione-straordinaria-e-indagini-archeologiche-nellarea-del-Thermopolium-Regio-V-Insula-3-ambienti-2-e-1_.pdf",
+   "План и описание. Права на оригинал у издателя.",
+   "По поворотам прилавка и расположению сосудов воспроизведён нижний уровень. Изображения птиц и собаки нарисованы в игре."
+  ],
+  [
+   "53-VICO",
+   "Раскопки в V · переулок Балконов",
+   "https://pompeiisites.org/en/press-kit-en/discoveries-continue-at-the-regio-v-site/",
+   "План и описание. Права на оригинал у издателя.",
+   "Парк описывает ряд из четырёх или пяти балконов напротив ограды сада. В игре их четыре."
+  ],
+  [
+   "53-GIARD",
+   "Дом с садом · план раскопок",
+   "https://pompeii.uk/R5/5%2003%20giardino%20plan.htm",
+   "План и описание. Права на оригинал у издателя.",
+   "Раскрыта обследованная сторона участка. Границы и высоты сада приблизительны."
+  ],
+  [
+   "53-ORION",
+   "Орион · знаки на полу",
+   "https://arxiv.org/pdf/1910.13145",
+   "План и описание. Права на оригинал у издателя.",
+   "Осанна, Мальи и Ферро. Проход с улицы, группа напольных знаков и помещения с мозаиками. Рисунок выложен в упрощённом виде."
+  ],
+  [
+   "53-ORION2",
+   "Дом Ориона · план 2018–2019 годов",
+   "https://pompeii.uk/R5/5%2002%20orion%20plan.htm",
+   "План и описание. Права на оригинал у издателя.",
+   "Вход и крытый зал с более поздним полом. Помещения в глубине согласованы с соседней застройкой."
+  ],
+  [
+   "53-LEDA",
+   "Дом Леды · план атрия",
+   "https://pompeiisites.org/wp-content/uploads/01_E-Journal-Casa-di-Leda-1-1.pdf",
+   "План и описание. Права на оригинал у издателя.",
+   "Отчёт 2024 года, рис. 1. Постройки согласованы с сохранившимися входами. Краски и живописные вставки воссозданы."
+  ],
+  [
+   "53-HELLE",
+   "Дом Геллы и Фрикса · планы и разрезы",
+   "https://pompeiisites.org/wp-content/uploads/05_E-Journal-Disastri-stratificati-nuovi-dati-dalla-Casa-di-Elle-e-Frisso-Regio-V-insula-6-civico-10.pdf",
+   "План и описание. Права на оригинал у издателя.",
+   "Отчёт Парка от 30 апреля 2025 года, рис. 2. Сохранившиеся помещения показаны в пределах исследованного участка."
+  ],
+  [
+   "53-CAS",
+   "От казармы до частного дома · V.5.3",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=48",
+   "План и описание. Права на оригинал у издателя.",
+   "Путеводитель Парка, с. 48. Колонны перистиля и закрытые в жилой фазе пролёты."
+  ],
+  [
+   "53-CASPLAN",
+   "V.5.3 · план участка",
+   "https://pompeii.uk/R5/5%2005%2003%20plan.htm",
+   "План и описание. Права на оригинал у издателя.",
+   "Частный перистиль отличается от казарм у театров."
+  ],
+  [
+   "53-DELF",
+   "Дом дельфинов и улица Серебряной свадьбы",
+   "https://pompeiisites.org/wp-content/uploads/REGIO-V-EXCAVATIONS-ENG.pdf",
+   "План и описание. Права на оригинал у издателя.",
+   "По описанию Парка воссозданы мотивы на входах. Глубина закрытых объёмов за фасадами условна."
+  ],
+  [
+   "53-V7",
+   "V.7 · схема фасадов и входов",
+   "https://pompeii.uk/Plans/plan_5_07.htm",
+   "План и описание. Права на оригинал у издателя.",
+   "Эта часть нумерации менялась в разных публикациях. Фасады расположены по линии улицы."
+  ],
+  [
+   "53-CITY",
+   "План Парка · городские кварталы",
+   "https://pompeiisites.org/wp-content/uploads/Pompeiweb2023.pdf",
+   "План и описание. Права на оригинал у издателя.",
+   "Использован для сверки кварталов. Карта игры не заменяет обмерного чертежа."
+  ],
+  [
+   "53-GLAD",
+   "Казармы гладиаторов · путеводитель Парка",
+   "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=114",
+   "План и описание. Права на оригинал у издателя.",
+   "План портика и назначение после землетрясения 62 года. Помещения восточного крыла и предметы снаряжения."
+  ],
+  [
+   "53-ARM",
+   "Восточная экседра и её находки",
+   "https://pompeiiinpictures.org/R8/8%2007%2016%20p1.htm",
+   "План и описание. Права на оригинал у издателя.",
+   "Публикация по материалам У. Гелла и Дж. П. Ганди. Цвета колонн и находки шлемов. Сцена с открытыми сундуками воссоздана."
+  ],
+  [
+   "53-CELLS",
+   "Восточные комнаты и лестницы",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R8/8%2007%2016%20p2.htm",
+   "План и описание. Права на оригинал у издателя.",
+   "Фотографии помещений квадрипортика. Видимые лестницы восточного крыла в этой модели не служат игровым маршрутом."
+  ],
+  [
+   "53-CALCE",
+   "Республиканские термы · исследование строительных фаз",
+   "https://publications.dainst.org/journals/aa/article/view/4644",
+   "План и описание. Права на оригинал у издателя.",
+   "М. Трюмпер и соавторы, Republican Baths at Pompeii. К 79 году здесь уже не было действующих бань. Место складирования материалов и часть ограждений воссозданы."
+  ],
+  [
+   "53-VIII5",
+   "VIII.5 · исследования Свободного университета Берлина",
+   "https://www.geschkult.fu-berlin.de/e/klassarch/forschung/projekte/Prime-Location-at-Pompeii/index.html",
+   "План и описание. Права на оригинал у издателя.",
+   "Связь участка бывших терм с соседними домами и улицей."
+  ],
+  [
+   "53-FORO",
+   "Треугольный форум · путеводитель Парка",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=110",
+   "План и описание. Права на оригинал у издателя.",
+   "Святилище, пропилеи, колоннада и сооружения на открытой площади."
+  ],
+  [
+   "53-DORIC",
+   "Дорический храм · раскопки",
+   "https://pompeiisites.org/en/excavations-plan-en/triangular-forum/",
+   "План и описание. Права на оригинал у издателя.",
+   "Состояние святилища к 79 году. Основание храма отделено от более позднего портика."
+  ],
+  [
+   "53-MAU",
+   "Август Мау · план Треугольного форума",
+   "https://www.gutenberg.org/files/42715/42715-h/42715-h.htm",
+   "План и описание. Права на оригинал у издателя.",
+   "Pompeii, Its Life and Art, главы XIX–XX. План III и рис. 60–62. Положение круглого навеса над колодцем и полукруглой скамьи."
+  ],
+  [
+   "53-H-PLAN",
+   "S. Heath, E. Poehler и Pompeii Linked Open Data · Участки и комнаты",
+   "https://github.com/p-lod/p-lod-data",
+   "CC BY, версия в мастере не указана",
+   "Границы участков и очертания помещений взяты из данных P-LOD в city.json и spaces.json. Ниже указаны основания для выбора застройки и открытого грунта. Высоты, проёмы, группировка кровель и обстановка в модели условны."
+  ],
+  [
+   "53-H-ORCHARD",
+   "W. F. Jashemski и соавторы · Produce Gardens, Gardens of the Roman Empire",
+   "https://www.cambridge.org/core/books/gardens-of-the-roman-empire/produce-gardens/DE6652CD0AAEDF6CF2F20158F6762F63",
+   "Справочный источник",
+   "В I.22 найдены ряды преимущественно молодых деревьев, цистерна, алтарь и триклиний в тени трёх деревьев. У I.15 подтверждён молодой виноградник, а для II.5 опубликован план с двумя триклиниями и винодельней."
+  ],
+  [
+   "53-H-I22",
+   "Pompeii in Pictures · I.22.2",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R1/1%2022%2002.htm",
+   "Справочный источник",
+   "Жилое владение, плодовый сад и каменные ложа со столом под открытым небом. Положение деревьев и обеденной группы в модели приблизительное."
+  ],
+  [
+   "53-H-I223",
+   "Pompeii in Pictures · I.22.3",
+   "https://pompeiiinpictures.com/pompeiiinpictures/R1/1%2022%2003.htm",
+   "Справочный источник",
+   "Вход и северная группа комнат по соседству с садом I.22.2. В модели учтены только пять очертаний помещений I.22.3, попавших в объединённый участок. Контуры нераскопанного дома не достроены."
+  ],
+  [
+   "53-H-QUARTIO",
+   "Parco archeologico di Pompei · Casa di Ottavio Quartione",
+   "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=30",
+   "Справочный источник",
+   "II.2.2. Традиционный атрий, два перпендикулярных канала с каскадами и фонтанами, восточный биклиний. В игре перепад высот передан ступенями воды, проходы оставлены на общем уровне."
+  ],
+  [
+   "53-H-EURIPUS",
+   "Pompeii in Pictures · II.2.2",
+   "https://pompeiiinpictures.com/pompeiiinpictures/R2/2%2002%2002%20quickie.htm",
+   "Справочный источник",
+   "Атрий 2, малый перистиль g, верхний канал i, биклиний k и нижний сад l. Фотографии позволяют сопоставить водную ось, нимфей и комнаты."
+  ],
+  [
+   "53-H-FELIX",
+   "Parco archeologico di Pompei · Giulia Felice",
+   "https://pompeiisites.org/mostre-ed-eventi/giulia-felice/",
+   "Справочный источник",
+   "II.4. В составе владений Юлии Феликс засвидетельствованы дом с атрием, сад, бани с круглым помещением и апсидой, торговые помещения и большой парк."
+  ],
+  [
+   "53-H-FELIX2",
+   "Pompeii in Pictures · Praedia di Giulia Felice",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R2/2%2004%2003%20quickie.htm",
+   "Справочный источник",
+   "II.4.3, II.4.6 и II.4.10. Связь атрия с западным портиком, летним триклинием, длинным садовым бассейном и задними жилыми комнатами."
+  ],
+  [
+   "53-H-EUROPA",
+   "Parco archeologico di Pompei · Casa della Nave Europa",
+   "https://pompeiisites.org/wp-content/uploads/Pompei_18_Febbraio_cartella_brochure.pdf#page=6",
+   "Справочный источник",
+   "I.15.3. Монументальные туфовые колонны перистиля и помещения жилого дома."
+  ],
+  [
+   "53-H-EUROPA2",
+   "Pompeii in Pictures · I.15.3, Room plan",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R1/1%2015%2003%20plan.htm",
+   "Справочный источник",
+   "Вход 5, портик 10, перистиль 13, помещения 1–12 и большой открытый сад 14 в южной части квартала."
+  ],
+  [
+   "53-H-COLUMNS",
+   "Pompeii in Pictures · Casa delle colonne cilindriche",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R1/1%2016%2002.htm",
+   "Справочный источник",
+   "I.16.2. Входной коридор, неполный перистиль с цистерной, триклиний с запада и помещения с востока. Внешний огород в модели показан условно."
+  ],
+  [
+   "53-H-FUGITIVI",
+   "Parco archeologico di Pompei · Orto dei Fuggiaschi",
+   "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=27",
+   "Справочный источник",
+   "I.21. Жилую застройку в большой южной части к 79 году сменил виноградник. Там засвидетельствован открытый триклиний с перголой."
+  ],
+  [
+   "53-H-FUGITIVI2",
+   "Pompeii in Pictures · I.21.2",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R1/1%2021%2002.htm",
+   "Справочный источник",
+   "В северной части I.21 засвидетельствованы дом, проход в атрий, боковые помещения и выход к саду I.21.6."
+  ],
+  [
+   "53-H-ATRES",
+   "Pompeii in Pictures · II.3.4",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R2/2%2003%2004.htm",
+   "Справочный источник",
+   "II.3.4. Вытянутый жилой корпус, входной коридор, атрий, триклиний и таблин. Южная часть открыта в сторону садового участка II.3.6."
+  ],
+  [
+   "53-H-ATRES2",
+   "Pompeii in Pictures · II.3.6",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R2/2%2003%2006.htm",
+   "Справочный источник",
+   "Сад за домом II.3.4 и вход в него. Посадки здесь иллюстративны."
+  ],
+  [
+   "53-H-TORCULAR",
+   "Pompeii in Pictures · II.5.5",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R2/2%2005%2005.htm",
+   "Справочный источник",
+   "II.5. Винодельня и каменный обеденный комплекс с её южной стороны. Нераскопанные части квартала оставлены без предполагаемых зданий."
+  ],
+  [
+   "53-H-HERCULES",
+   "Parco archeologico di Pompei · Casa del Giardino di Ercole",
+   "https://pompeiisites.org/wp-content/uploads/brochure_giardinodiercole.pdf#page=1",
+   "Справочный источник",
+   "II.8.6. Дом и возделываемый сад с нимфеем, триклинием, ларарием и алтарём. Функция парфюмерной мастерской и состав посадок остаются предметом интерпретации."
+  ],
+  [
+   "53-H-HERCULES2",
+   "Pompeii in Pictures · II.8.6, часть 6",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R2/2%2008%2006%20p6.htm",
+   "Справочный источник",
+   "Архивные фотографии раскопок привязывают обеденную группу и ларарий к юго-востоку сада."
+  ],
+  [
+   "53-H-GEMINAE",
+   "Parco archeologico di Pompei · Casa del Triclinio all’aperto",
+   "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=36",
+   "Справочный источник",
+   "II.9.5–7. Виноградник, открытый триклиний и парные фонтаны с мозаичными нишами."
+  ],
+  [
+   "53-H-GEMINAE2",
+   "Pompeii in Pictures · II.9.7, часть 2",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R2/2%2009%2007%20p2.htm",
+   "Справочный источник",
+   "Триклиний расположен западнее фонтанов. У западной стены засвидетельствован алтарь, со стороны дома II.9.5 есть выход к посадкам."
+  ],
+  [
+   "53-H-CITHARA",
+   "Parco archeologico di Pompei · Casa del Citarista",
+   "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=14",
+   "Справочный источник",
+   "I.4.5. Два атрия и три перистиля, в среднем перистиле бассейн с фонтанами. Бронзовая скульптурная группа в модели не воспроизведена."
+  ],
+  [
+   "53-H-CITHARA2",
+   "Pompeii in Pictures · I.4.5",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R1/1%2004%2005.htm",
+   "Справочный источник",
+   "Расположение входного коридора в западной части и вид от него в сторону атрия и таблина."
+  ],
+  [
+   "53.1-A",
+   "Путеводитель Археологического парка, с. 35",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=35",
+   "Справочный источник",
+   "Открытая палестра в высокой зубчатой ограде. Десять входов, три линии портиков, платаны и бассейн."
+  ],
+  [
+   "53.1-B",
+   "У. Яшемски · Gardens of the Roman Empire",
+   "https://roman-gardens.github.io/id/49e4c2d1b1/",
+   "Справочный источник",
+   "Внутренний размер бассейна 34,55 × 22,25 м. По слепкам корневых пустот восстановлены два ряда платанов с интервалом около восьми метров."
+  ],
+  [
+   "53.1-C",
+   "Схема входов II.7",
+   "https://www.pompeiiinpictures.eu/Plans/plan_2_07.htm",
+   "Справочный источник",
+   "Нумерация и расположение десяти входов, двух комнат привратника и общественной уборной."
+  ],
+  [
+   "53.1-D",
+   "Северная стена в 1939 году · II.7.7",
+   "https://www.pompeiiinpictures.eu/R2/2%2007%2007.htm",
+   "Справочный источник",
+   "Снимки и чтения CIL IV 7586–7592, 7988 и 7989. Историческая привязка к участку стены. Разбиение на группы и рисунок букв в игре условны."
+  ],
+  [
+   "53.1-E",
+   "Западная экседра и комнаты у ворот",
+   "https://www.pompeiiinpictures.eu/R2/2%2007%2009.htm",
+   "Справочный источник",
+   "Проход от западной улицы, вид алтаря и фасада экседры."
+  ],
+  [
+   "53.1-F",
+   "Помещение II.7.11",
+   "https://www.pompeiiinpictures.eu/R2/2%2007%2011.htm",
+   "Справочный источник",
+   "План, расположение сидений и сведения об отводе воды."
+  ],
+  [
+   "53.1-G",
+   "Участок II.7 · P-LOD",
+   "https://p-lod.org/urn/urn:p-lod:id:r2-i7-p9",
+   "Справочный источник",
+   "Контуры из слоёв property и space в наборе Pompeii Linked Open Data. Прямоугольный водоём очерчен по внутреннему контуру помещения 6."
+  ],
+  [
+   "53.1-H",
+   "Стабиевы термы · путеводитель Парка, с. 95",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=95",
+   "Справочный источник",
+   "Разделение банных помещений, двора и бассейна. Назначение основных залов."
+  ],
+  [
+   "53.1-I",
+   "План последней фазы · М. Трюмпер и соавторы",
+   "https://pompeiisites.org/wp-content/uploads/6-E-Journal-Truemper.pdf#page=2",
+   "Справочный источник",
+   "Расположение раздевален, холодных и горячих залов, нимфеев и служебных помещений. Заглавные римские цифры на плане обозначают залы."
+  ],
+  [
+   "53.1-J",
+   "Исследования Стабиевых терм",
+   "https://pompeiisites.org/en/excavations-plan-en/stabian-baths-and-republican-baths/",
+   "Справочный источник",
+   "Последовательность строительных фаз. В игровую реконструкцию не включены помещения более ранних периодов, которые к 79 году уже перестроили."
+  ],
+  [
+   "53.1-K",
+   "Святилище Исиды · путеводитель Парка, с. 117",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=117",
+   "Справочный источник",
+   "Двор, подиум, алтарь и ритуальная вода."
+  ],
+  [
+   "53.1-L",
+   "План храма Исиды",
+   "https://pompeiiinpictures.com/pompeiiinpictures/R8/8%2007%2028%20plan.htm",
+   "Справочный источник",
+   "Контуры храмового двора, галереи и помещений у стен."
+  ],
+  [
+   "53.1-M",
+   "Зал собраний · виды арок",
+   "https://pompeiiinpictures.com/pompeiiinpictures/R8/8%2007%2028%20p14.htm",
+   "Справочный источник",
+   "Пять проёмов с западной стороны. Их размещение проверено по фотографиям, отделка восстановлена условно."
+  ],
+  [
+   "53.1-N",
+   "Пургаторий · рельефы и спуск",
+   "https://pompeiiinpictures.com/pompeiiinpictures/R8/8%2007%2028%20p7.htm",
+   "Справочный источник",
+   "Юго-восточный участок святилища. Остатки лепного декора вокруг входа."
+  ],
+  [
+   "53.1-O",
+   "План здания Эвмахии · P-LOD",
+   "https://p-lod.org/urn/urn:p-lod:id:r7-i9-p1",
+   "Справочный источник",
+   "Обмерные контуры, расположение портиков и экседр. Положение проёмов читается по сохранившемуся плану, высота стен и убранство предположительны."
+  ],
+  [
+   "53.1-P",
+   "Здание Эвмахии · путеводитель Парка, с. 94",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=94",
+   "Справочный источник",
+   "Вход со стороны Форума, апсида, галерея и статуя Эвмахии."
+  ],
+  [
+   "53.1-Q",
+   "Археологический парк · Эвмахия",
+   "https://pompeiisites.org/en/exhibitions-and-events/eumachia-en/",
+   "Справочный источник",
+   "Посвящение Эвмахии и статуя, которую установили сукновалы."
+  ],
+  [
+   "53.1-R",
+   "Дж. и А. Стивенс · Pompeii Perspectives, VII.9",
+   "https://www.pompeiiperspectives.org/index.php/regio-vii-insula-9",
+   "Справочный источник",
+   "Второй вход с улицы Изобилия и соседняя дверь VII.9.68."
+  ],
+  [
+   "53.1-S",
+   "А. Мау и Ф. Келси · план и реконструкция",
+   "https://www.gutenberg.org/files/42715/42715-h/42715-h.htm#fig255",
+   "Справочный источник",
+   "Сопоставление западного входа, двух галерей и пластики апсиды."
+  ],
+  [
+   "53.2-park",
+   "Путеводитель парка, с. 35",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=35",
+   "Справочный источник",
+   "Большая палестра II.7. Открытый двор, десять входов, портики с трёх сторон и высокая ограда."
+  ],
+  [
+   "53.2-plane",
+   "Платаны и размеры бассейна",
+   "https://roman-gardens.github.io/id/49e4c2d1b1/",
+   "Справочный источник",
+   "У. Яшемски. Слепки корневых пустот указывают на два ряда платанов с шагом около восьми метров на севере, западе и юге. Внутренний размер бассейна 34,55 × 22,25 м."
+  ],
+  [
+   "53.2-slope",
+   "Западная лестница и уклон",
+   "https://publications.topoi.org/publication/48070/",
+   "Справочный источник",
+   "Р. Хенцель и М. Трюмпер, с. 133, прим. 103. Три ступени тянулись по всей ширине западной стороны. Дно понижалось с запада на восток от 1 до 2,6 м. Ширина проступей и точный профиль в игре условны."
+  ],
+  [
+   "53.2-basin",
+   "Архивные снимки бассейна",
+   "https://www.pompeiiinpictures.eu/R2/2%2007%2003.htm",
+   "Справочный источник",
+   "Pompeii in Pictures приводит отрывок из отчёта Notizie degli Scavi за 1939 год, с. 189–190. В момент извержения чаша была сухой, подвод воды разобран. Детали желобов, фактура и цвет покрытия воссозданы условно."
+  ],
+  [
+   "53.2-flowers",
+   "Путеводитель парка, с. 37",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=37",
+   "Справочный источник",
+   "Для сада Геркулеса II.8.6 в путеводителе упомянуты розы, фиалки и лилии. Порядок посадки, сорта, окраска и одновременное цветение выбраны для игры."
+  ],
+  [
+   "53.2-uncertain",
+   "О трактовке пыльцы",
+   "https://orca.cardiff.ac.uk/id/eprint/169889/3/A%20thorn%20in%20the%20flesh_Clean%20%281%29.pdf#page=16",
+   "Справочный источник",
+   "На участке известны грядки и следы деревьев. Точный набор цветов установить не удалось. Цветники в игре показывают один из возможных вариантов."
+  ],
+  [
+   "53.2-vine",
+   "Раскопки виноградника",
+   "https://roman-gardens.github.io/id/0f38629b65/",
+   "Справочный источник",
+   "У. Яшемски. В большом винограднике II.5 зафиксированы 2 014 пустот от корней лоз и столько же следов опор. Игра передаёт характер рядов. Число кустов и координаты каждой опоры не воспроизводят опись находок."
+  ],
+  [
+   "53.2-garden",
+   "Сад беглецов",
+   "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/un-medico-nellorto-dei-fuggiaschi-a-pompei-esami-radiografici-e-ricostruzione-archeologica/",
+   "Справочный источник",
+   "Археологический парк Помпей. История раскопок Сада беглецов. Сорт винограда и устройство деревянных деталей в игре условны."
+  ],
+  [
+   "53.2-site",
+   "Планы и адреса P-LOD",
+   "https://p-lod.org/",
+   "Справочный источник",
+   "Планы служат для привязки участков, домов и дворов. Они не устанавливают расположение каждого растения."
+  ],
+  [
+   "54.0-plan",
+   "План амфитеатра",
+   "https://www.gutenberg.org/cache/epub/42715/pg42715-images.html",
+   "Справочный источник",
+   "А. Мау, Pompeii, Its Life and Art. План, проходы и разрез амфитеатра. В игровой модели песок находится примерно на шесть метров ниже входа. Профиль уклонов и верхние ярусы воссозданы приближённо."
+  ],
+  [
+   "54.0-dim",
+   "Обмеры II.6",
+   "https://www.amphi-theatrum.de/1795.html",
+   "Справочный источник",
+   "В каталоге Amphi-Theatrum приведены размеры арены 66,8 × 34 м. В модели выбрана ширина 34,5 м по данным К. Уэлч, The Roman Amphitheatre, 2007, с. 194–195. Направление осей и размещение лестниц сверены с контурами P-LOD."
+  ],
+  [
+   "54.0-steps",
+   "Западная лестница",
+   "https://www.pompeiiinpictures.org/R2/2%2006%2000%20p2.htm",
+   "Справочный источник",
+   "Архив Pompeii in Pictures. Два подхода к общей площадке и отдельный проход под ней. Передвижение по галерее в игре ограничено смотровой площадкой."
+  ],
+  [
+   "54.0-poem",
+   "Прорисовка CIL IV 2487",
+   "https://www.uv.es/sphv/11/10_kruschwitz11.pdf#page=18",
+   "Справочный источник",
+   "П. Крушвиц, илл. 10. Для чёрной штукатурки и положения в проходе использовано описание CIL IV 2487. Перевод на русский язык дан в игре."
+  ],
+  [
+   "54.0-paint",
+   "Копии росписей",
+   "https://www.pompeiiinpictures.org/R2/2%2006%2000%20p4.htm",
+   "Справочный источник",
+   "Сюжеты подиума по мотивам копий Морелли. Сочетание цветов, птицы, венок и порядок повторов выбраны художником."
+  ],
+  [
+   "54.0-arms",
+   "Снаряжение гладиаторов",
+   "https://royalarmouries.org/objects-and-stories/stories/the-world-of-the-gladiators",
+   "Справочный источник",
+   "Оружие и силуэты ориентированы на типы мурмиллона и фракийца. Орнамент, действия судьи, зрители, освещение и поединок придуманы для игры."
+  ],
+  [
+   "55.0-fields",
+   "Панели из Боскотреказе",
+   "https://www.metmuseum.org/essays/the-augustan-villa-at-boscotrecase",
+   "Справочный источник",
+   "Римская вилла близ Помпей служит аналогией для тёмных полей, миниатюр и тонких разделителей. Сочетания красок, сосуды и растительные орнаменты созданы для игры. Их привязка к отдельным комнатам условна."
+  ],
+  [
+   "55.0-lime",
+   "Росписи и отделка фасадов",
+   "https://pompeiiperspectives.org/index.php/condition-assessment-analysis/conclusions",
+   "Справочный источник",
+   "Проект Pompeii Perspectives сопоставляет состояние уличных фасадов. Для вида до извержения в игре выбрана более цельная штукатурка с локальными следами ремонта и износа."
+  ],
+  [
+   "55.0-facade",
+   "Фасады помпейских улиц",
+   "https://www.diva-portal.org/smash/get/diva2%3A416740/fulltext01.pdf#page=282",
+   "Справочный источник",
+   "В исследовании Streets, Spaces and Places показано деление фасада на горизонтальные зоны. Высота цоколей, цвета, толщина и степень истирания красочного слоя в игре меняются от дома к дому и не являются обмерами."
+  ],
+  [
+   "55.0-dipinti",
+   "Побелка под надписью",
+   "https://pompeiiinpictures.org/R1/1%2011%2002.htm",
+   "Справочный источник",
+   "Описание участка I.11.2 даёт пример предвыборных надписей на побелке. Границы мазков придуманы. Если материал в записи не указан, вид краски и подложки предположителен."
+  ],
+  [
+   "55.0-doors",
+   "Слепки дверей II.2.2",
+   "https://pompeiiinpictures.com/pompeiiinpictures/R2/2%2002%2002%20p1.htm",
+   "Справочный источник",
+   "Слепки входных створок и сведения о металлических креплениях дают представление о помпейских дверях. Цвет древесины, форма колец и узор обивки на других улицах условны."
+  ],
+  [
+   "55.0-door2",
+   "Слепок из дома I.3.24",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R1/1%2003%2024.htm",
+   "Справочный источник",
+   "Рисунок слепка показывает две створки и запирающее устройство. Места петель и углы открытия приспособлены к проходам модели."
+  ],
+  [
+   "55.0-mau",
+   "План и разрезы базилики",
+   "https://www.gutenberg.org/cache/epub/42715/pg42715-images.html#Page_70",
+   "Справочный источник",
+   "Август Мау, «Помпеи. Их жизнь и искусство», глава IX. План, фрагменты и предложенные автором разрезы помогают различать сохранившиеся части и реконструкцию. Схема верха, деревянная лестница, ограждение и обстановка помоста в игре предположительны."
+  ],
+  [
+   "55.0-hall",
+   "Базилика в путеводителе",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=105",
+   "Справочный источник",
+   "Археологический парк Помпей. Ориентиры для зала, колоннады, входов и трибунала. Масштаб согласован с площадью игры. Высота кровли и цвета отделки неизвестны."
+  ],
+  [
+   "55.0-rider",
+   "Памятники Форума",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=87",
+   "Справочный источник",
+   "Путеводитель парка отмечает конные статуи у подия и рельеф в доме Луция Цецилия Юкунда. Типы портретов и убранство постаментов в игровой модели выбраны свободно."
+  ],
+  [
+   "55.0-apollo",
+   "Святилище Аполлона",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=83",
+   "Справочный источник",
+   "Для лучника использован образ бронзовой статуи двора. Точное положение культовой фигуры не установлено."
+  ],
+  [
+   "55.0-euma",
+   "Статуя Евмахии",
+   "https://pompeiisites.org/en/exhibitions-and-events/eumachia-en/",
+   "Справочный источник",
+   "Материал парка об Евмахии. Одежда и силуэт игровой фигуры опираются на античный образ, без точного копирования портрета."
+  ],
+  [
+   "55.0-birds",
+   "Фауна Помпей, с. 38",
+   "https://cris.unibo.it/retrieve/80078b99-5de5-46ee-8341-0883d560dd79/FOLDER-it-2025-596.pdf#page=38",
+   "Справочный источник",
+   "В отчёте о раскопках Дома царицы Каролины перечислены сизый голубь, обыкновенная горлица и домовый воробей. Видовой состав трёх игровых моделей опирается на эти находки. Поведение и расположение стай придуманы."
+  ],
+  [
+   "55.0-ercolano",
+   "Геркуланские ворота",
+   "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=74",
+   "Справочный источник",
+   "Один широкий проезд и два прохода по сторонам. Расстояния между ними и высоты приспособлены к игровой улице."
+  ],
+  [
+   "55.0-nola",
+   "Ноланские ворота",
+   "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=44",
+   "Справочный источник",
+   "В описании парка отмечены ряды туфа, свод, выступы и рельеф над проездом. Отдельные блоки и положение дорожного полотна реконструированы."
+  ],
+  [
+   "55.0-gate",
+   "Городские укрепления",
+   "https://archaeology.brown.edu/sites/default/files/papers/Jones2012.pdf#page=12",
+   "Справочный источник",
+   "Везувианские ворота пострадали при землетрясении. Их проходимость и восстановленный облик в игре условны. Размеры остальных ворот заимствуют пропорции описанных типов."
+  ],
+  [
+   "55.0-burials",
+   "Некрополи Помпей",
+   "https://pompeiisites.org/en/pompeii-map/analysis/the-necropolis-of-pompeii/",
+   "Справочный источник",
+   "Вдоль дорог показаны примеры гробниц, в том числе полукруглые скамьи, надгробные столбики и алтари. Карту отдельных захоронений эти группы не воспроизводят. У Сарнских ворот погребальные памятники не добавлены."
+  ],
+  [
+   "55.0-somma",
+   "Везувий до 79 года",
+   "https://www.amracenter.com/doc/pubblicazioni/AMRA_guida_Vesuvio.pdf#page=29",
+   "Справочный источник",
+   "Схема 17 в путеводителе AMRA показывает развитие старой кальдеры. Облик горы перед извержением остаётся спорным. В модели выбран широкий гребень, расстояния и высоты сжаты."
+  ],
+  [
+   "55.0-shore",
+   "Берег и равнина Сарно",
+   "https://www.mdpi.com/2073-445X/13/8/1198",
+   "Справочный источник",
+   "Сопоставление скважин и вариантов реконструкции побережья. Точные очертания протоков, расположение пашни и рядов деревьев в игре условны."
+  ],
+  [
+   "56.0-magi",
+   "Устав Урсона, § 62",
+   "https://droitromain.univ-grenoble-alpes.fr/Anglica/urso_johnson.html",
+   "Справочный источник",
+   "Устав другой римской колонии перечисляет двух ликторов при дуумвире, писцов и глашатая. Порядок шествия и число сопровождающих в Помпеях в 79 году точно не установлены."
+  ],
+  [
+   "56.0-procession",
+   "Рельеф из Помпей · Археологический парк",
+   "https://pompeiisites.org/press-kit/rebus-dalla-storia/",
+   "Справочный источник",
+   "Местный образец для фигуры должностного лица и его свиты. Костюмы и путь через площадь восстановлены для игры."
+  ],
+  [
+   "56.0-traffic",
+   "Помпейские улицы · Археологический парк",
+   "https://pompeiisites.org/en/pompeii-map/analysis/along-the-streets-of-pompeii/",
+   "Справочный источник",
+   "Мостовая, тротуары и переходы. Положение и траектории прохожих в игре зависят от окружающих препятствий."
+  ],
+  [
+   "56.0-roof",
+   "Римский дом · Археологический парк",
+   "https://pompeiisites.org/en/pompeii-map/analysis/roman-housing/",
+   "Справочный источник",
+   "В традиционном атрии через комплювий в кровле дождь попадал в имплювий. Размер и положение каждого окна в игре рассчитаны по плану помещения и модели бассейна."
+  ],
+  [
+   "56.0-script",
+   "CIL IV 7621 · Гейдельбергский университет",
+   "https://pompeji.materiale-textkulturen.de/inschriften.php",
+   "Справочный источник",
+   "У III.2.1 кроме призыва избрать Гая Юлия Полибия эдилом читается обращение к фонарщику. Кисть, лестница и жест помощника показывают, как могла идти работа. В базе ищите номер 7621."
+  ],
+  [
+   "56.0-sign",
+   "Работа мастеров надписей",
+   "https://www.researchgate.net/publication/390188121_Painting_Signs_in_Ancient_Pompeii_Contextualizing_scriptores_and_Their_Work",
+   "Справочный источник",
+   "Текст на стене, его масштаб и труд мастеров. Одновременная работа двух персонажей на фасаде является реконструкцией."
+  ],
+  [
+   "56.0-measure",
+   "Стол мер · Путеводитель парка, с. 85",
+   "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=85",
+   "Справочный источник",
+   "У храма Аполлона сохранился стол для проверки мер объёма. Соседняя сцена проверки торговых весов эдилом придумана для этой площади."
+  ],
+  [
+   "56.0-venus",
+   "Эпитафия смотрителя · Парк, с. 51",
+   "https://pompeiisites.org/wp-content/uploads/Piano-della-sostenibilita-il-piano-strategico-del-parco-archeologico-di-pompei-2024-2030.pdf#page=51",
+   "Справочный источник",
+   "Местная надпись свидетельствует о смотрителе храма Венеры. Ключ и точное место у святилища выбраны для игры."
+  ],
+  [
+   "56.0-mule",
+   "Постоялый двор · CIL IV 113",
+   "https://pompeii.uk/R6/6%2017%2001.htm",
+   "Справочный источник",
+   "Надпись у VI.17.1 упоминает погонщиков мулов. В игре двое людей встречаются у Геркуланских ворот, рядом с постоялым двором."
+  ],
+  [
+   "56.0-cloth",
+   "Сукновальня Стефана · Парк, с. 73",
+   "https://pompeiisites.org/wp-content/uploads/Pompei-ING-LR-link.pdf#page=73",
+   "Справочный источник",
+   "В I.6.7 обрабатывали ткань. Стопки материи, цвета и встреча работников у входа реконструированы."
+  ],
+  [
+   "56.0-bread",
+   "Пекарня IX.10.1 · Отчёт парка",
+   "https://pompeiisites.org/wp-content/uploads/E-Journal_3_27_06_2023.pdf#page=2",
+   "Справочный источник",
+   "В комплексе зафиксирована пекарня. Пекарь с хлебом у входа представляет занятие, известное по раскопкам."
+  ],
+  [
+   "56.0-lamps",
+   "Мастерская ламп · Археологический парк",
+   "https://pompeiisites.org/en/excavations-plan-en/oil-lamp-workshop/",
+   "Справочный источник",
+   "За Ночерскими воротами археологи выявили следы изготовления светильников. Уличная торговля у ворот воссоздана для игры."
+  ],
+  [
+   "56.0-land",
+   "Камни на границе города · Дж. Бодел",
+   "https://www.researchgate.net/profile/John-Bodel/publication/375091658_Epigraphic_Culture_and_the_Epigraphic_Mode/links/677c2b12fb9aff6eaa0ab8bb/Epigraphic-Culture-and-the-Epigraphic-Mode.pdf#page=23",
+   "Справочный источник",
+   "Надписи сообщают об обмере общественных земель по поручению Веспасиана. Рейка, табличка и расположение работников условны."
+  ],
+  [
+   "56.0-trade",
+   "Торговля на фризе Юлии Феликс",
+   "https://openscholar.uga.edu/record/15526/files/tucker_joan_r_200212_ma.pdf#page=98",
+   "Справочный источник",
+   "На изображениях с фриза есть уличные торговцы и покупатели. Точное расположение показанных прилавков на Форуме установить по фризу нельзя."
+  ],
+  [
+   "56.0-court",
+   "Базилика · Путеводитель парка, с. 105",
+   "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=105",
+   "Справочный источник",
+   "Базилика использовалась для судебных разбирательств и деловых встреч. Писец и выступающий в игре собирательные персонажи."
+  ],
+  [
+   "56.0-wax",
+   "Восковые таблички Цецилия Юкунда",
+   "https://www.cambridge.org/core/books/orthographic-traditions-and-the-subelite-in-the-roman-empire/introduction/AA724B0E4F2ED33ADD5671D99B9A85D1",
+   "Справочный источник",
+   "Архив помпейца Цецилия Юкунда содержит расписки и сведения о торгах. Отдельное заседание в базилике придумано."
+  ],
+  [
+   "56.0-seven",
+   "Атрий VII.7.10 · Pompeii in Pictures",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/r7/7%2007%2010.htm",
+   "Справочный источник",
+   "Виды со стороны южного входа помогают определить расположение атрия. Измерения проёма приведены по модели."
+  ],
+  [
+   "56.0-garden",
+   "Сад VI.8.23 · Фотографии раскопок",
+   "https://www.pompeiiinpictures.com/pompeiiinpictures/R6/6%2008%2023%20p3.htm",
+   "Справочный источник",
+   "На снимках различим выход из таблина в сторону сада. Видимая в игре галерея по краям двора воссоздана условно."
+  ]
+ ],
+ "excluded": [
+  "AGP",
+  "EDR v10",
+  "PBMP GIS",
+  "Flohr",
+  "CHRE",
+  "RTDB tables",
+  "Porta Stabia SU",
+  "Desarbre tables",
+  "museum catalogues and photos",
+  "external 3D assets"
+ ]
+}
