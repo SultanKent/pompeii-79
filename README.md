@@ -20,4 +20,4 @@ Cloudflare Pages uses Direct Upload. Pushing to GitHub alone does not publish a 
 wrangler pages deploy public --project-name pompeii-79 --branch main
 ```
 
-Only `public/` goes online. The build scripts and manifests stay private. Asset credits and third-party notices are included in the game.
+Cloudflare Pages serves only `public/`. The public GitHub repository also includes the build scripts and release manifests. Asset credits and third-party notices are included in the game.
