@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Арена и сады · Помпеи 79</title>
+<meta name="description" content="Сравните 20 ракурсов. Посмотрите бой гладиаторов, поднимитесь на галерею и загляните в сады в игре «Помпеи 79».">
+<meta name="theme-color" content="#101f20"><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;--paper:#fbf3e3;--gold:#f5cd8a;--ink:#102121;--line:rgba(249,225,172,.22);--soft:#bfcdc8;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--paper);background:radial-gradient(55% 90% at 94% 19%,#4d302a 0%,transparent 94%),linear-gradient(12deg,#160f17,#261b22 72%);font-family:Segoe UI,Arial,sans-serif;min-height:100vh;line-height:1.45}
+a{color:inherit;text-decoration:none}
+button{font:inherit;border:0;cursor:pointer;color:inherit;background:none;padding:0}
+button,a,input{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #fff1ac;outline-offset:4px}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+header,main{width:min(94%,1790px);margin:auto}
+header,.brand,nav,nav a,.counter,.navbtn,.play,.actions,.thumbnav,.track,.label,.upper,.modes,.note a,.shelfhead,.cap,.small,.badge{display:flex;align-items:center}
+header{height:84px;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{gap:12px}
+.seal{width:45px;height:45px;color:var(--gold)}
+.brand span{font:600 22px/1 var(--serif);letter-spacing:.1em}
+.brand i{font-weight:400;color:var(--gold)}
+.brand small{display:block;margin-top:6px;font:600 9px/1.1 Segoe UI,sans-serif;letter-spacing:.41em}
+nav{gap:clamp(18px,3vw,52px);font-size:14px;color:#e6e2d4}
+nav a{gap:8px}
+nav a:hover,.source:hover,.archive:hover,.navbtn:hover{color:var(--gold)}
+nav svg{width:18px;height:18px}
+nav .back{color:var(--gold)}
+main{padding:clamp(20px,3.5vh,42px) 0 32px}
+.scene{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,24%,440px);align-items:stretch;gap:clamp(24px,3vw,57px)}
+.viewer{min-width:0}
+.viewport{position:relative;isolation:isolate;aspect-ratio:16/9;overflow:hidden;background:#10201e;box-shadow:0 16px 38px #07140f40;border-radius:3px;--reveal:32%}
+.pictures,.pictures img,#slide{position:absolute;inset:0;width:100%;height:100%;user-select:none}
+.pictures{pointer-events:none}
+.pictures img{display:block;object-fit:cover}
+#old{clip-path:inset(0 calc(100% - var(--reveal)) 0 0)}
+.divider{background:#fff2cb;position:absolute;left:var(--reveal);height:100%;width:2px;margin-left:-1px;box-shadow:0 0 6px #182a2573;pointer-events:none}
+.handle{position:absolute;left:50%;top:50%;width:47px;height:47px;display:grid;place-items:center;transform:translate(-50%,-50%);color:#312e21;background:#ffefcc;border-radius:50%;box-shadow:0 3px 18px #13161142}
+.handle svg{width:29px;height:19px;stroke-width:2}
+#slide{display:block;appearance:none;-webkit-appearance:none;margin:0;border:0;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:2}
+#slide::-webkit-slider-thumb{width:1px;height:64px;-webkit-appearance:none;appearance:none}
+#slide::-moz-range-thumb{width:1px;height:64px;border:0}
+#slide:focus-visible~.divider .handle{outline:3px solid #244535;outline-offset:2px}
+.viewport:has(#slide:focus-visible){outline:2px solid var(--gold);outline-offset:3px}
+.badge{position:absolute;top:18px;gap:7px;font-size:13px;font-weight:600;color:#fbf7ed;padding:6px 11px;border-radius:3px;background:#13201edb;pointer-events:none}
+.badge i{font:normal 13px/1 Georgia;color:#e6d4b5}
+#previous{left:17px}
+#current{right:17px;background:#25392ddd}
+.single .divider{display:none}
+.solo .handle{opacity:0}
+.actions{margin-top:16px;gap:10px;justify-content:space-between;color:var(--soft)}
+.modes{border:1px solid var(--line);border-radius:4px}
+.modes button{font-size:14px;height:38px;padding:0 16px;white-space:nowrap}
+.modes button+button{border-left:1px solid var(--line)}
+.modes button[aria-pressed=true]{background:#e8c98c;color:#152224;font-weight:600}
+.modes button:hover:not([aria-pressed=true]),.expand:hover{background:#ffffff0d;color:var(--paper)}
+.expand{display:grid;place-items:center;border:1px solid var(--line);width:40px;height:40px;border-radius:4px}
+.expand svg{width:19px;height:19px}
+.tip{font-size:14px;color:#acbfb8}
+.note{display:flex;flex-direction:column;position:relative;min-width:0}
+.upper{justify-content:space-between;gap:16px}
+h1,h2,p{margin:0}
+h1{font:400 clamp(23px,1.9vw,35px)/1.1 var(--serif)}
+.small{color:var(--gold);gap:8px;font-size:13px;letter-spacing:.09em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.small span{color:var(--soft)}
+.ornament{flex:1;display:flex;max-height:159px;min-height:59px;align-items:center;margin:12px 0 18px;overflow:hidden;position:relative;color:var(--gold)}
+.ornament:after{content:"";height:1px;background:linear-gradient(to right,#d4b57999,transparent);width:61%}
+.branch{height:100%;width:48%;max-height:123px;max-width:188px;stroke-width:1.7}
+.cap{gap:8px;color:var(--gold);font-size:12px;letter-spacing:.105em;font-weight:600;text-transform:uppercase}
+h2{font:400 clamp(35px,3.2vw,55px)/1.045 var(--serif);text-wrap:balance;letter-spacing:-.025em;padding:12px 0 14px}
+#description{font-size:clamp(16px,1.22vw,20px);line-height:1.53;color:#d9e3db;max-width:43ch;text-wrap:pretty}
+.note a{gap:9px;width:fit-content}
+.source{font-size:14px;color:var(--soft);margin:14px 0 auto}
+.source span{text-decoration:underline;text-decoration-color:#9ba99e6e;text-underline-offset:4px}
+.source svg{height:14px;width:14px}
+.play{background:var(--gold);color:#172c28;border-radius:4px;padding:15px 23px;justify-content:space-between;transition:background .16s,transform .16s;font-weight:650;font-size:16px;margin-top:25px}
+a.play{width:100%}
+.play:hover{background:#ffe1a5;transform:translateY(-2px)}
+.play svg{height:22px;width:23px;stroke-width:1.9}
+.shelf{margin-top:clamp(19px,3.5vh,46px);padding-top:19px;border-top:1px solid var(--line)}
+.shelfhead{justify-content:space-between;gap:12px}
+.shelf h3{font:400 23px var(--serif);margin:0}
+.thumbnav{gap:9px}
+.navbtn{border:1px solid var(--line);border-radius:50%;justify-content:center;width:41px;height:41px;color:#ffedc5}
+.navbtn:hover{border-color:var(--gold);background:#fff2cc0b}
+.navbtn svg{width:19px;height:19px}
+.track{gap:14px;margin:10px -3px 0;padding:4px 3px 9px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#8e856644 transparent;scroll-snap-type:x proximity;overscroll-behavior-inline:contain}
+.thumb{text-align:left;align-self:stretch;position:relative;flex:none;scroll-snap-align:start;width:clamp(138px,12vw,204px)}
+.thumb img{display:block;aspect-ratio:16/9;width:100%;object-fit:cover;outline:2px solid transparent;outline-offset:2px;border-radius:2px;opacity:.79}
+.thumb:hover img,.thumb[aria-current] img{opacity:1}
+.thumb[aria-current] img{outline-color:var(--gold)}
+.thumb span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;margin-top:8px;color:#c4d2c9}
+.thumb[aria-current] span{color:var(--gold)}
+.thumb i{position:absolute;top:6px;left:6px;font:normal 12px/1.2 Segoe UI,sans-serif;color:#fff9ec;background:#0a1617c9;padding:2px 6px;border-radius:2px}
+footer{color:var(--soft);display:flex;gap:13px 30px;flex-wrap:wrap;font-size:13px;margin-top:18px}
+footer a:hover{color:var(--gold)}
+footer span{margin-right:auto}
+#err{padding:14px;border-left:2px solid var(--gold)}
+body.focused{overflow:hidden}
+body.focused .viewer{position:fixed;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;background:#071112}
+body.focused .viewport,body.focused .actions{width:min(100%,calc((100dvh - 102px) * 16 / 9))}
+body.focused .actions{justify-content:space-between}
+@media(min-width:1100px) and (max-height:790px){header{height:66px}.ornament{max-height:84px}main{padding-top:21px}.shelf{margin-top:20px;padding-top:12px}h2{font-size:38px}.thumb{width:148px}}
+@media(max-width:1100px){
+ .scene{gap:22px;grid-template-columns:minmax(0,1fr) 283px}.ornament{min-height:38px;max-height:55px;margin:8px 0 11px}
+ h1{font-size:21px}h2{font-size:32px}.tip{display:none}#description{font-size:15.5px}.play{margin-top:18px;font-size:15px;padding:13px 17px}.cap{font-size:11px}
+}
+@media(max-width:925px){
+ header{height:70px}.brand span{font-size:18px}.seal{width:39px;height:39px}.brand small{font-size:7px}nav{font-size:13px;gap:18px}
+ .scene{display:flex;flex-direction:column;gap:16px}
+ .note{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,30%);gap:0 22px;align-items:center}
+ .ornament{display:none}.upper{grid-row:1;grid-column:1/-1;margin-bottom:15px}
+ h1{font-size:22px}.cap{grid-row:2;grid-column:1}.play{grid-row:2/4;grid-column:2;margin:0}h2{grid-row:3;grid-column:1}
+ #description{grid-row:4;grid-column:1/-1;max-width:68ch}.source{grid-row:5;grid-column:1/-1}.tip{display:block}.shelf{padding-top:15px;margin-top:25px}
+}
+@media(max-width:630px){
+ header,main{width:92%}header{height:62px}.brand{gap:7px}.brand span{font-size:15px}.brand small{font-size:6.5px;letter-spacing:.32em}.seal{width:34px;height:34px}
+ nav .earlier,header nav svg,.tip{display:none}nav{gap:16px}nav a{font-size:13px;min-height:39px}
+ main{padding:14px 0 20px}
+ .scene{gap:15px}.viewer{margin:0 -4.35%}.viewport{border-radius:0;box-shadow:none}.actions{margin:12px 4% 0}
+ .modes button{padding:0 13px;font-size:14px;height:39px}.handle{width:37px;height:37px}.handle svg{width:22px}.badge{font-size:12px;top:9px;gap:4px;padding:4px 8px}.badge i{font-size:11px}
+ #previous{left:9px}#current{right:9px}.note{display:flex;flex-direction:column;align-items:flex-start}
+ .upper{width:100%;padding-top:12px;margin-bottom:15px;border-top:1px solid var(--line)}h1{font-size:18px}
+ h2{font-size:33px;padding:6px 0 9px}.source{font-size:13px;margin-top:9px}
+ .play{margin-top:17px;font-size:16px}.shelf{margin-top:20px;padding-top:14px}.shelf h3{font-size:21px}.thumb{width:132px}
+ .track{gap:12px}.thumb span{font-size:13px}.thumbnav{gap:8px}footer{margin:14px 0 0;gap:12px}
+ .small{font-size:12px}.cap{font-size:11px}body.focused .viewer{margin:0}
+}
+@media(max-width:362px){nav{gap:10px}.brand span{font-size:13px}.seal{width:30px;height:30px}.modes button{font-size:12px;padding:0 11px}.badge i{display:none}body.focused .expand{width:34px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style><script defer src="./assets/reference69.js?v=58.0"></script><style>html{overflow-x:hidden}body article *{overflow-wrap:anywhere;min-width:0}body svg{max-width:100%}.lang69{z-index:10000;display:flex;position:fixed;bottom:8px;left:10px;background:#1f211ff2;border:1px solid #f1e4c145;gap:0;padding:2px;border-radius:1.5rem}.lang69 button[data-language69]{font:600 14px/1 system-ui,sans-serif;display:inline-flex;align-items:center;justify-content:center;padding:0;min-width:37px;height:33px;color:#fff8f1;background:transparent;border:0;border-radius:2rem;cursor:pointer}.lang69 button[data-language69][aria-pressed=true]{color:#241813;background:#f0dcaf}</style></head>
+<body>
+<header>
+ <a class="brand" href="./" aria-label="Помпеи 79. В игру">
+ <svg class="seal" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25"/><circle cx="26" cy="26" r="21" stroke-dasharray="1 3"/><path d="M9 22 26 13 43 22ZM12 25H40M15 29V36M22 29V36M30 29V36M37 29V36M12 39H40"/></svg>
+ <span>POMPEII <i>79</i><small>BEFORE THE ASH</small></span></a>
+ <nav aria-label="Город">
+  <a class="earlier" href="./basilica.html">Базилика и росписи</a>
+  <a href="./credits.html#munera62"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4Q7 2 12 5Q17 2 22 4V20Q17 18 12 21Q7 18 2 20ZM12 5V21"/></svg>Источники</a>
+  <a class="back" href="./?start=arena">В игру</a>
+ </nav>
+</header>
+<main>
+<div class="scene">
+ <section class="viewer" id="viewer" aria-label="Сравнение двух версий игры">
+  <div class="viewport" id="photo">
+   <div class="pictures" id="pictures"></div>
+   <input type="range" id="slide" max="100" min="0" value="32" aria-label="Доля предыдущей версии слева">
+   <div class="divider"><span class="handle"><svg aria-hidden="true" viewBox="0 0 34 24"><path d="M11 5 4 12 11 19M23 5 30 12 23 19"/></svg></span></div>
+   <div id="previous" class="badge">Было <i>53.2</i></div><div id="current" class="badge">Сейчас <i>54.0</i></div>
+  </div>
+  <div class="actions">
+   <div class="modes" role="group" aria-label="Показать">
+    <button data-show="100" aria-pressed="false">Было</button>
+    <button data-show="50" aria-pressed="true">Сравнить</button>
+    <button data-show="0" aria-pressed="false">Сейчас</button>
+   </div>
+   <span class="tip">Потяните за разделитель</span>
+   <button class="expand" id="expand" aria-controls="viewer" aria-expanded="false" aria-label="Развернуть снимки"><svg aria-hidden="true" viewBox="0 0 24 24"><path id="expandShape" d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+  </div>
+  <p id="err" role="alert" hidden>Не удалось открыть снимок. <button id="retry">Загрузить ещё раз</button></p>
+ </section>
+ <section class="note" aria-label="Об этом месте">
+  <div class="upper"><h1>Арена и сады</h1><div class="small"><b id="number">01</b><span>/ 20</span></div></div>
+  <div class="ornament" aria-hidden="true">
+   <svg class="branch" viewBox="0 0 185 117" preserveAspectRatio="xMinYMid meet" fill="none" stroke="#e8bd83" stroke-linejoin="round" stroke-linecap="round">
+<path d="M19 50Q53 35 103 43L163 57Q151 64 118 63L119 87L94 101L72 90L63 99L49 84L43 66L30 74L26 59Z" fill="#dda45a" fill-opacity=".075"/>
+<path d="M39 43Q57 10 98 26Q123 32 131 48M18 50Q60 58 154 56M47 65L89 65L96 59M50 68L52 79L62 94M57 68L59 81M64 68L65 88M71 68L72 88M78 68L79 89M85 68L86 87M92 63L94 96M57 36L56 23L84 17L111 21L124 33L113 39M60 22L57 16L91 9L128 16L143 35L123 34M67 15L69 20M75 13L77 18M84 11L84 16M93 10L92 17M101 12L99 18M110 13L108 19M120 15L115 24M129 19L121 28M136 26L126 32"/>
+<circle cx="105" cy="73" r="8"/><path d="M106 67L107 71L112 72L108 75L110 79L105 76L101 79L102 74L99 71L104 71Z" fill="#e8bd83" stroke="none"/>
+</svg>
+  </div>
+  <div class="cap" id="place"></div>
+  <h2 id="title" aria-live="polite"></h2>
+  <p id="description"></p>
+  <a id="source" class="source" href="./credits.html#munera62" target="_blank" rel="noopener noreferrer"><span id="ref"></span></a>
+  <a class="play" id="go" href="./?start=sica">Войти в это место</a>
+ </section>
+</div>
+<nav class="shelf" aria-label="Все виды" style="display:block">
+ <div class="shelfhead">
+  <h3>Выберите ракурс</h3>
+  <div class="thumbnav"><button id="prev" class="navbtn" aria-label="Предыдущий ракурс"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M11 5 4 12 11 19"/></svg></button>
+  <button id="next" class="navbtn" aria-label="Следующий ракурс"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20M13 5 20 12 13 19"/></svg></button></div>
+ </div>
+ <div id="rail" class="track"></div>
+</nav>
+<footer><span>Кадры из игры · одни координаты в плане, высота зависит от рельефа</span><a href="./?start=arena">К гладиаторам</a><a href="./viridia61.html">Архив 53.2</a><a href="./plans52.html">О реконструкции</a></footer>
+</main>
+<noscript>Для сравнения снимков включите JavaScript в браузере.</noscript>
+<script>
+'use strict';
+const views=[{"place":"Амфитеатр","addr":"II.6.1","key":"sica","title":"Мурмиллон и фракиец","txt":"По изогнутому клинку и малому щиту можно узнать фракийца. Следите за передней ногой. Во время выпада он переносит вес, подводит щит и возвращается в стойку.","order":0,"ref":"arms","src":["Снаряжение гладиаторов","https://royalarmouries.org/objects-and-stories/stories/the-world-of-the-gladiators"]},{"place":"Амфитеатр","addr":"II.6.1","key":"cavea","title":"Судья с жезлом","txt":"Судья следит за оружием обоих бойцов. Во время обмена ударами он поднимает жезл. Движения бойцов и судьи поставлены для игры.","order":1,"ref":"arms","src":["Снаряжение гладиаторов","https://royalarmouries.org/objects-and-stories/stories/the-world-of-the-gladiators"]},{"place":"Амфитеатр","addr":"II.6.1","key":"gradusii","title":"С верхней галереи","txt":"Раньше под этой точкой была наружная стена. Теперь можно подняться от улицы и увидеть всё кольцо трибун. Нажмите Y, чтобы спуститься к поединку.","order":2,"ref":"steps","src":["Западная лестница","https://www.pompeiiinpictures.org/R2/2%2006%2000%20p2.htm"]},{"place":"Амфитеатр","addr":"II.6.1","key":"scala","title":"Западная лестница","txt":"Два марша сходятся над служебным коридором. Ступени и площадка ведут на галерею, а нижний проход выходит прямо на песок.","order":3,"ref":"steps","src":["Западная лестница","https://www.pompeiiinpictures.org/R2/2%2006%2000%20p2.htm"]},{"place":"Амфитеатр","addr":"II.6.1","key":"porta","title":"От ворот к песку","txt":"Северный проход уходит под ряды трибун. Спуститесь по склону и посмотрите налево, между опорами сохранился текст о самой стене.","order":4,"ref":"plan","src":["План амфитеатра","https://www.gutenberg.org/cache/epub/42715/pg42715-images.html"]},{"place":"Амфитеатр","addr":"II.6.1","key":"paries","title":"Стих на чёрной стене","txt":"Надпись CIL IV 2487 высмеивает привычку оставлять записи на стенах. Подойдите и нажмите E, чтобы прочитать перевод. Начертание букв воссоздано для игры.","order":5,"ref":"poem","src":["Прорисовка CIL IV 2487","https://www.uv.es/sphv/11/10_kruschwitz11.pdf#page=18"]},{"place":"Амфитеатр","addr":"II.6.1","key":"podium","title":"У края арены","txt":"Росписи идут по внутренней стене под первым рядом. В рисунке использованы мотивы старых копий. Птицы с венком и чередование сцен придуманы для игры.","order":6,"ref":"paint","src":["Копии росписей","https://www.pompeiiinpictures.org/R2/2%2006%2000%20p4.htm"]},{"place":"Амфитеатр","addr":"II.6.1","key":"southgate","title":"Южный свод","txt":"Отсюда видно, как над проездом поднимаются зрительские ряды. Дальше коридор выводит на улицу за амфитеатром.","order":7,"ref":"plan","src":["План амфитеатра","https://www.gutenberg.org/cache/epub/42715/pg42715-images.html"]},{"place":"Амфитеатр","addr":"II.6.1","key":"cuniculus","title":"Под западной лестницей","txt":"Этот ход уже северного и южного. Держитесь прямо, чтобы выйти под общей площадкой двух лестничных маршей.","order":8,"ref":"steps","src":["Западная лестница","https://www.pompeiiinpictures.org/R2/2%2006%2000%20p2.htm"]},{"place":"Амфитеатр","addr":"II.6.1","key":"velum","title":"Тень над трибунами","txt":"С края арены просматриваются проходы между секторами. Размеры полотнищ, их окраска и места зрителей в этой сцене условны.","order":9,"ref":"plan","src":["План амфитеатра","https://www.gutenberg.org/cache/epub/42715/pg42715-images.html"]},{"place":"Сад Геркулеса","addr":"II.8.6","key":"flos","title":"Между грядками","txt":"Лилии и фиалки растут на разной высоте. У земли видны сердцевидные листья, над ними раскрываются светлые лилии.","order":10,"ref":"flowers","src":["Путеводитель парка, с. 37","https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=37"]},{"place":"Сад Геркулеса","addr":"II.8.6","key":"lilium","title":"Белые лилии","txt":"Внутри цветка теперь видны тонкие нити с пыльниками. Сбоку заметны закрытые бутоны и изгиб отогнутых лепестков.","order":11,"ref":"flowers","src":["Путеводитель парка, с. 37","https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=37"]},{"place":"Дом Фавна","addr":"VI.12.2","key":"rosae","title":"Розы в саду","txt":"У каждого бутона несколько слоёв лепестков. Их легче рассмотреть, если повернуться к свету боком. Точное место куста выбрано для игры.","order":12,"ref":"site","src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"place":"Жилой дом","addr":"VI.6.1","key":"holus","title":"Салат во дворе","txt":"У основания листья шире и темнее. Взгляните на розетку сверху, чтобы заметить волны по краям и жилки в центре листа.","order":13,"ref":"site","src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"place":"Условный квартал","addr":"","key":"pinea","title":"Под пинией","txt":"Пройдите под кроной. Пучки хвои следуют за направлением ветвей и пропускают свет. Облик этого участка города предположительный.","order":14,"ref":"site","src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"place":"Большая палестра","addr":"II.7","key":"platanus","title":"В тени платанов","txt":"С нижней стороны видны ветви и просветы между листьями. Положение рядов в палестре опирается на следы древних корней.","order":15,"ref":"plane","src":["Платаны и размеры бассейна","https://roman-gardens.github.io/id/49e4c2d1b1/"]},{"place":"Сад беглецов","addr":"I.21.2","key":"fructus","title":"Плодовые деревья","txt":"В просветах между ветками видны плоды и тёмная листва в глубине кроны. Посадки в кадре показывают возможный облик сада.","order":16,"ref":"site","src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"place":"Владения Юлии Феликс","addr":"II.4.3","key":"olivae","title":"Оливковые ветви","txt":"Крона собрана из ветвей разной длины. За светлыми краями листьев можно различить более тёмные побеги.","order":17,"ref":"site","src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"place":"Виноградник у амфитеатра","addr":"II.5.2","key":"vinea","title":"Между лозами","txt":"Лоза тянется вдоль опор. Подойдите к грозди и пройдите сбоку, чтобы увидеть отдельные ягоды за листьями.","order":18,"ref":"vine","src":["Раскопки виноградника","https://roman-gardens.github.io/id/0f38629b65/"]},{"place":"Сад беглецов","addr":"I.21.2","key":"uva","title":"С изнанки листа","txt":"Черешок поддерживает жилки рассечённого листа. Рядом с молодыми побегами видны тёмные грозди. Сорт винограда в игре условен.","order":19,"ref":"vine","src":["Раскопки виноградника","https://roman-gardens.github.io/id/0f38629b65/"]}];
+const $=id=>document.getElementById(id),range=$('slide'),rail=$('rail'),go=$('go'),frame=$('photo'),modes=Array.from(document.querySelectorAll('[data-show]'));
+const keyFromUrl=()=>Math.max(0,views.findIndex(v=>v.key===location.hash.slice(1)));
+const two=n=>String(n).padStart(2,'0'),file=(v,c)=>'./muneraImgs62/'+v.key+'-'+c+'.webp';
+let index=-1,stamp=0;
+function compare(x){
+ const value=Number(x);
+ range.value=value;
+ range.setAttribute('aria-valuetext','Слева было '+value+'%, справа сейчас '+(100-value)+'%');
+ frame.style.setProperty('--reveal',value+'%');
+ frame.classList.toggle('single',value===100||value===0);
+ $('previous').hidden=value<(innerWidth>900?17:25);
+ $('current').hidden=value>(innerWidth>900?83:75);
+ const pick=value===0?0:value===100?100:50;
+ for(const b of modes)b.setAttribute('aria-pressed',Number(b.dataset.show)===pick)
+}
+range.addEventListener('input',()=>compare(range.value));
+for(const b of modes)b.onclick=()=>compare(b.dataset.show);
+for(const [i,v] of views.entries()){
+ const button=document.createElement('button'),thumb=new Image(),tag=document.createElement('i'),name=document.createElement('span');
+ button.type='button';button.className='thumb';button.title=v.place+' · '+v.title;
+ button.setAttribute('aria-label',two(i+1)+' · '+button.title);
+ thumb.src=file(v,'s');thumb.width=240;thumb.height=135;thumb.style.height='auto';thumb.loading=i<8?'eager':'lazy';thumb.alt='';
+ name.textContent=v.title;tag.textContent=two(i+1);
+ button.append(thumb,tag,name);button.onclick=()=>show(i,true);
+ rail.appendChild(button)
+}
+const small=()=>matchMedia('(max-width:925px)').matches;
+function centre(i){
+ const btn=rail.children[i];
+ const x=btn.getBoundingClientRect().left-rail.getBoundingClientRect().left;
+ if(x<1||x+btn.offsetWidth+1>rail.offsetWidth)
+   rail.scrollTo({left:Math.max(0,rail.scrollLeft+x-(rail.offsetWidth-btn.offsetWidth)/2),behavior:'instant'})
+}
+function request(v,c,alt){
+ const image=new Image();
+ image.alt=alt+' · '+v.place+' · '+v.title;
+ image.id=c==='a'?'old':'now';image.width=1216;image.height=684;
+ image.decoding='async';image.fetchPriority='high';image.src=file(v,c);
+ return image.decode().then(()=>image)
+}
+async function show(i,byHand=false){
+ i=(views.length+i)%views.length;
+ const token=++stamp,item=views[i];
+ index=i;
+ for(const [j,b] of Array.from(rail.children).entries()){
+  if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')
+ }
+ centre(i);
+ if(byHand){
+   history.replaceState(null,'','#'+item.key);
+   if(small()&&scrollY>frame.offsetHeight*.26&&!document.body.classList.contains('focused'))window.scrollTo({top:0,behavior:'instant'})
+ }
+ frame.setAttribute('aria-busy','true');$('err').hidden=true;
+ try{
+  const pics=await Promise.all([request(item,'b','Сейчас'),request(item,'a','Было')]);
+  if(stamp!==token)return;
+  $('pictures').replaceChildren(...pics);
+  $('title').textContent=item.title;$('number').textContent=two(i+1);
+  $('place').textContent=item.place+(item.addr?' · '+item.addr:'');
+  $('description').textContent=item.txt;
+  $('source').href=item.src?item.src[1]:'./credits.html#munera62';
+  $('ref').textContent=item.src?item.src[0]:'Что здесь реконструировано';
+  go.href='./?start='+item.key;
+  document.title=item.title+' · Арена и сады · Помпеи 79';
+  frame.dataset.shot=item.key
+ }catch(err){
+  if(stamp===token)$('err').hidden=false
+ }finally{
+  if(stamp===token)frame.setAttribute('aria-busy','false')
+ }
+}
+function focusView(on){
+ document.body.classList.toggle('focused',on);
+ $('expand').setAttribute('aria-expanded',on);
+ $('expand').setAttribute('aria-label',on?'Свернуть снимки':'Развернуть снимки');
+ $('expandShape').setAttribute('d',on?'M3 9H9V3M15 3V9H21M21 15H15V21M9 21V15H3':'M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15');
+ for(const e of document.querySelectorAll('header,.note,.shelf,footer'))e.inert=on
+}
+$('expand').onclick=()=>focusView(!document.body.classList.contains('focused'));
+$('retry').onclick=()=>show(index);
+$('prev').onclick=()=>show(index-1,true);$('next').onclick=()=>show(index+1,true);
+window.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&document.body.classList.contains('focused')){focusView(false);$('expand').focus();return}
+ if(e.target===range||e.metaKey||e.altKey||e.ctrlKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault();show(index+(e.key==='ArrowLeft'?-1:1),true);
+  if(e.target?.classList?.contains('thumb'))rail.children[index].focus({preventScroll:true})
+ }
+});
+window.addEventListener('resize',()=>{compare(range.value);if(index>=0)centre(index)});
+window.addEventListener('hashchange',()=>show(keyFromUrl()));
+compare(range.value);show(keyFromUrl());
+</script>
+</body></html>
