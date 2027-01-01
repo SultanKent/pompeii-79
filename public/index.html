@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><link rel="preload" as="image" fetchpriority="high" href="./assets/equus73.webp"><title>Pompeii 79 · Before the Ash</title><meta name="description" content="Walk through Pompeii in AD 79. Step inside Roman homes and read the words people left on the walls. Available in English and Russian."><link rel="icon" href="data:,"><script defer src="./assets/lang69.js?v=58.6"></script><script defer src="./assets/reader69.js?v=58.6"></script>
+ <script type="module" onerror="window.iter72?.fail()" crossorigin src="./assets/index-v52.js?v=58.6"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dfl_I54H.css">
+<link rel="stylesheet" href="./assets/book69.css?v=58.6"><link rel="preload" as="image" href="./assets/traces70.png?v=58.6"></head>
+<body><canvas id="game"></canvas>
+<div id="hud">
+<div class="shade"></div>
+<header><button id="home" title="Об игре и источниках"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" stroke="currentColor"><circle cx="27" cy="27" r="25"/><circle cx="27" cy="27" r="22" stroke-dasharray="1 3"/><path d="M11 22 27 13 43 22Z M13 25H41M15 37H39M12 40H42M17 26V36M23 26V36M31 26V36M37 26V36" stroke-width="1.8"/></svg>
+<span>POMPEII <b>79</b><small>BEFORE THE ASH</small></span></button>
+<nav><button id="festival" aria-label="День зрелищ" title="День зрелищ · K"><i data-i="mask"></i><span>Зрелища</span><kbd>K</kbd></button><button id="album" aria-hidden="true" inert tabindex="-1" aria-label="Один день в Помпеях" title="Фотоальбом · C"><i data-i="camera"></i><span>Один день</span><kbd>C</kbd></button><button id="vOne" aria-hidden="true" inert tabindex="-1" title="Прогулка по кварталу V.1 · V">V.1</button><button id="find" aria-label="Поиск надписей" title="Поиск · F"><i data-i="search"></i><span>Поиск</span><kbd>F</kbd></button><button id="log" aria-label="Журнал" title="Журнал · J"><i data-i="book"></i><span>Журнал</span><b id="number"></b></button><span id="langSlot69"></span><button id="lighting" aria-label="Сменить освещение"></button><button id="gear" aria-label="Настройки"><i data-i="gear"></i></button></nav></header>
+<div id="compass"><div id="tape"></div><em></em></div>
+<button id="snap" aria-hidden="true" inert tabindex="-1" hidden><i data-i="camera"></i><span></span><kbd>P</kbd></button><button id="target" title="Отменить маршрут · X" hidden></button>
+<div id="ret"></div>
+<button id="mini" title="Карта · M"><canvas id="radar" width="360" height="360"></canvas><b>С</b><kbd>M</kbd></button>
+<div id="place"><small id="region"></small><div id="location"></div><small id="evidence" hidden></small></div>
+<div id="tutorial"><span><kbd>W A S D</kbd> Ходьба</span><span>Мышь · Обзор</span><span><kbd>R</kbd> Храмы и кварталы</span><span><kbd>Q</kbd> План дома</span></div>
+<div id="guide"><button id="wallCue" aria-hidden="true" inert tabindex="-1" hidden><i id="wallNeedle"></i><span id="wallCount"></span></button><button id="nearby" aria-hidden="true" inert tabindex="-1" title="Ближайшие уличные надписи · T">Надписи рядом<kbd>T</kbd></button></div>
+<button id="wallPin" hidden></button>
+<button id="hint" hidden></button><div id="notice" hidden></div>
+<button id="touchRead" hidden>Е</button><div id="stick"><div></div></div>
+</div>
+<section id="panel" hidden><div id="desk"><div id="side"><div id="tabs"><button data-tab="map">Карта</button><button data-tab="nearby">Рядом</button><button data-tab="archive">Поиск</button><button data-tab="journal">Журнал</button></div><div id="content"></div></div>
+<div id="sheet"><canvas id="map"></canvas><div id="mapCaption"><b>Pompeii</b> &nbsp; / &nbsp; 79 г. н. э.</div>
+<div id="zoom"><button id="in">+</button><button id="out">−</button><button id="locate" aria-label="Моя позиция"><i data-i="aim"></i></button></div>
+<div id="mapEvidence" hidden><span class="sourceLine"></span> Помещения P-LOD<br><span class="modelLine"></span> Стены реконструкции (не обмер)</div><div id="key">▲ Вы &nbsp; <span>● Надпись</span> &nbsp; ◆ Цель &nbsp; ▧ Гипотеза &nbsp; <em id="scale"></em></div>
+<div id="action" hidden></div></div></div>
+<div id="paper" hidden></div><button id="close" aria-label="Закрыть">×</button></section>
+<style>
+body #boot{position:fixed;z-index:100000;display:block;overflow:hidden;background:#112038;color:#fff3d4;font:normal 16px Manrope,Arial,sans-serif;letter-spacing:normal;transition:opacity .38s;isolation:isolate}
+#boot .mast{position:absolute;top:8.8%;left:0;width:100%;font:normal min(10vh,10vw) Georgia,"Times New Roman",serif;letter-spacing:.135em;text-shadow:0 3px 18px #04183177;padding-left:.13em}
+#boot .mast b{font-weight:400;color:#ffd692;letter-spacing:.06em}
+#boot .sub{font:600 clamp(10px,1.7vh,17px) Manrope,Arial,sans-serif;letter-spacing:.52em;margin-top:.7em;display:flex;justify-content:center;align-items:center;gap:1.45em}
+#boot .way{position:absolute;left:9%;right:9%;top:78%;height:2px}
+#boot .trek{position:absolute;left:-100%;width:100%;top:0;height:100%;background:linear-gradient(90deg,#ea8743,#ffda91);transform:translateX(0);transition:transform .34s ease-out}
+#boot .road{position:absolute;inset:0;transform:translateY(clamp(4px,1.5vh,15px));background:#e9c79550;overflow:hidden}
+#boot .ride{position:absolute;left:0;bottom:0;width:100%;height:0;animation:ride73 56s linear both;will-change:transform}
+#boot .rider{width:min(25vh,23vw);aspect-ratio:4/3;position:absolute;bottom:0;left:0;transform:translate3d(-50%,4%,0);overflow:hidden;contain:strict}
+#boot .rider img{position:absolute;inset:0;width:800%;height:600%;max-width:none;image-rendering:auto;animation:cycle73 .8s steps(1,end) infinite;will-change:transform;user-select:none;pointer-events:none}
+#boot .stones{position:absolute;bottom:22%;height:2.8vh;mask-image:linear-gradient(to right,transparent 10%,#000 19%);width:100%;overflow:hidden}
+#boot .gravel{height:100%;width:200%;will-change:transform;animation:path73 15s linear infinite;background-repeat:repeat-x;background-size:50% 100%}
+@keyframes path73{to{transform:translate3d(-50%,0,0)}}
+@keyframes ride73{
+0%{transform:translate3d(6%,0,0)}
+12%{transform:translate3d(37%,0,0)}
+24%{transform:translate3d(60%,0,0)}
+40%{transform:translate3d(77%,0,0)}
+63%{transform:translate3d(88%,0,0)}
+100%{transform:translate3d(95%,0,0)}}
+@keyframes cycle73{
+0%{transform:translate3d(0%,0%,0)}
+2.08333%{transform:translate3d(-12.5%,0%,0)}
+4.16667%{transform:translate3d(-25%,0%,0)}
+6.25%{transform:translate3d(-37.5%,0%,0)}
+8.33333%{transform:translate3d(-50%,0%,0)}
+10.41667%{transform:translate3d(-62.5%,0%,0)}
+12.5%{transform:translate3d(-75%,0%,0)}
+14.58333%{transform:translate3d(-87.5%,0%,0)}
+16.66667%{transform:translate3d(-87.5%,-16.666667%,0)}
+18.75%{transform:translate3d(-75%,-16.666667%,0)}
+20.83333%{transform:translate3d(-62.5%,-16.666667%,0)}
+22.91667%{transform:translate3d(-50%,-16.666667%,0)}
+25%{transform:translate3d(-37.5%,-16.666667%,0)}
+27.08333%{transform:translate3d(-25%,-16.666667%,0)}
+29.16667%{transform:translate3d(-12.5%,-16.666667%,0)}
+31.25%{transform:translate3d(-12.5%,-33.333333%,0)}
+33.33333%{transform:translate3d(-25%,-33.333333%,0)}
+35.41667%{transform:translate3d(-37.5%,-33.333333%,0)}
+37.5%{transform:translate3d(-50%,-33.333333%,0)}
+39.58333%{transform:translate3d(-62.5%,-33.333333%,0)}
+41.66667%{transform:translate3d(-75%,-33.333333%,0)}
+43.75%{transform:translate3d(-87.5%,-33.333333%,0)}
+45.83333%{transform:translate3d(-87.5%,-50%,0)}
+47.91667%{transform:translate3d(-75%,-50%,0)}
+50%{transform:translate3d(-62.5%,-50%,0)}
+52.08333%{transform:translate3d(-50%,-50%,0)}
+54.16667%{transform:translate3d(-37.5%,-50%,0)}
+56.25%{transform:translate3d(-25%,-50%,0)}
+58.33333%{transform:translate3d(-12.5%,-50%,0)}
+60.41667%{transform:translate3d(-12.5%,-66.666667%,0)}
+62.5%{transform:translate3d(-25%,-66.666667%,0)}
+64.58333%{transform:translate3d(-37.5%,-66.666667%,0)}
+66.66667%{transform:translate3d(-50%,-66.666667%,0)}
+68.75%{transform:translate3d(-62.5%,-66.666667%,0)}
+70.83333%{transform:translate3d(-75%,-66.666667%,0)}
+72.91667%{transform:translate3d(-87.5%,-66.666667%,0)}
+75%{transform:translate3d(-87.5%,-83.333333%,0)}
+77.08333%{transform:translate3d(-75%,-83.333333%,0)}
+79.16667%{transform:translate3d(-62.5%,-83.333333%,0)}
+81.25%{transform:translate3d(-50%,-83.333333%,0)}
+83.33333%{transform:translate3d(-37.5%,-83.333333%,0)}
+85.41667%{transform:translate3d(-25%,-83.333333%,0)}
+87.5%{transform:translate3d(-12.5%,-83.333333%,0)}
+89.58333%{transform:translate3d(0%,-83.333333%,0)}
+91.66667%{transform:translate3d(0%,-66.666667%,0)}
+93.75%{transform:translate3d(0%,-50%,0)}
+95.83333%{transform:translate3d(0%,-33.333333%,0)}
+97.91667%{transform:translate3d(0%,-16.666667%,0)}
+100%{transform:translate3d(0,0,0)}}
+#boot .stamp{position:absolute;width:100%;display:flex;justify-content:space-between;top:clamp(15px,4.5vh,46px);font-size:clamp(13px,2vh,21px);font-weight:500;align-items:center;font-variant-numeric:tabular-nums}
+#boot .stamp strong{color:#ffda93;letter-spacing:.04em;font-size:1.14em}
+#boot #again{background:#ffda93;color:#0c1b2c;border:none;padding:6px 16px;cursor:pointer}
+@media(max-aspect-ratio:4/5){#boot .mast{top:16%}#boot .sub{font-size:9px}#boot .rider{width:34vw}#boot .way{left:12%;right:12%}}
+@media(prefers-reduced-motion:reduce){#boot .rider img,#boot .ride,#boot .gravel{animation:none}#boot .ride{transform:translateX(40%)}body #boot,#boot .trek{transition:none}}
+</style>
+<div id="boot" lang="en">
+<canvas id="road72" aria-hidden="true"></canvas>
+<div class="mast">POMPEII <b>79</b><div class="sub">BEFORE THE ASH</div></div>
+<div aria-hidden="true" class="stones"><div class="gravel"></div></div><div class="way">
+<div class="road"><div id="line72" class="trek"></div></div>
+<div class="ride" aria-hidden="true"><div class="rider"><img id="steed" fetchpriority="high" alt="" src="./assets/equus73.webp" width="1536" height="864"></div></div>
+<div class="stamp"><span role="status" id="progress">On the road to Pompeii</span><strong id="mile72">0%</strong><button id="again" hidden>Retry</button></div>
+</div></div>
+<script>
+(()=>{
+const el=id=>document.getElementById(id),boot=el('boot'),bar=el('line72'),pct=el('mile72'),label=el('progress'),again=el('again');
+let amount=-1,bytes=0,waiting=false,dead=false;
+function show(n,title){
+ if(dead||n<=amount)return;
+ amount=n;pct.textContent=n+'%';if(title)label.textContent=title;
+ bar.style.transform='translateX('+n+'%)';
+}
+function fail(){
+ dead=true;label.textContent='Could not start Pompeii. Check your connection and WebGL 2.';pct.hidden=true;again.hidden=false;again.onclick=()=>location.reload()
+}
+show(0);
+async function get(k){
+ const response=await fetch('./'+k+'.json'+(k==='edition'?'?v=58.6':''));
+ if(!response.ok)throw Error(k);
+ if(!response.body)return response.json();
+ let reader=response.body.getReader(),chunks=[];
+ for(;;){
+  const {value,done}=await reader.read();if(done)break;
+  chunks.push(value);bytes+=value.length;show(Math.min(29,Math.floor(29*bytes/10839322)))
+ }
+ return new Response(new Blob(chunks)).json()
+}
+let files={};for(let key of ['city','spaces','edition']){files[key]=get(key);files[key].catch(fail)}
+async function stage(n,title){
+ if(n===30)await Promise.all(Object.values(files));
+ show(n,title);await new Promise(ok=>requestAnimationFrame(()=>setTimeout(ok,0)))
+}
+function done(gl){
+ if(waiting||dead)return;waiting=true;window.iter72.inFlight=true;
+ const fence=gl.fenceSync?.(gl.SYNC_GPU_COMMANDS_COMPLETE,0);
+ if(fence)gl.flush();
+ function check(){
+  if(fence&&gl.clientWaitSync(fence,0,0)===gl.TIMEOUT_EXPIRED)return requestAnimationFrame(check);
+  if(fence)gl.deleteSync(fence);
+  if(dead||gl.isContextLost())return fail();
+  show(100,'Welcome to Pompeii');
+  removeEventListener('resize',paint);
+  requestAnimationFrame(()=>{boot.style.opacity='0';boot.style.pointerEvents='none';window.iter72=null;setTimeout(()=>{boot.remove()},450)})
+ }
+ requestAnimationFrame(check)
+}
+window.iter72={files,stage,done,fail};
+function paint(){
+ const c=el('road72'),w=innerWidth,h=innerHeight,k=Math.min(1.6,devicePixelRatio,2200/w,1440/h);
+ c.width=w*k;c.height=h*k;
+ const ctx=c.getContext('2d',{alpha:false}),W=c.width*900/c.height,H=900;
+ ctx.scale(c.height/900,c.height/900);
+ let seed=727;
+ const rnd=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+ function wash(y,Y,...colors){let g=ctx.createLinearGradient(0,y,0,Y);colors.forEach((v,i)=>g.addColorStop(i/(colors.length-1),v));return g}
+ function shape(color,...v){ctx.fillStyle=color;ctx.beginPath();for(let i=0;i<v.length;i+=2)ctx.lineTo(v[i],v[i+1]);ctx.closePath();ctx.fill()}
+ function rect(color,x,y,w,h){ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}
+ function oval(color,x,y,w,h=w){ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,w,h,0,0,7);ctx.fill()}
+ const sun=.32*W,peak=.66*W,ink='#10192a',brick='#ae4930';
+ rect(wash(0,570,'#0f2339','#29516a','#779299','#ef9b67','#ffdb89'),0,0,W,900);
+ let g=ctx.createRadialGradient(sun,468,30,sun,468,390);g.addColorStop(0,'#ffdc76');g.addColorStop(.42,'#ff945449');g.addColorStop(1,'#ff805000');rect(g,0,50,W,650);
+ oval('#ffefb3',sun,465,58);
+ for(let j=0;j<29;j++){
+  let x=rnd()*W,y=294+rnd()*190,a=65+rnd()*285;
+  shape(j%3?'#fbd79847':'#fff1c759',x-a,y,x-30,y-4,x+26,y-8*rnd(),x+a*.8,y-5,x+45,y-1,x+10,y+1)
+ }
+ for(let i=0;i<8;i++){
+  let x=sun+50+rnd()*138,y=316+rnd()*60,z=4+rnd()*9;
+  shape('#293347',x-z,y-3,x,y,x+z*.9,y-6,x,y+2)
+ }
+ function ridge(tone,base,amp,phase){
+  let v=[-5,740];for(let x=-5;x<W+18;x+=14)v.push(x,base+amp*(.46*Math.sin(x/70+phase)+.31*Math.sin(x/29)+.16*rnd()));
+  shape(tone,...v,W+18,740)
+ }
+ ridge('#c78269',502,31,4);
+ ctx.save();ctx.translate(peak,0);ctx.scale(Math.min(W/1400,1.45),1);
+ shape(wash(345,544,'#574765','#985d63','#c67b5e'),-535,525,-326,472,-237,434,-130,389,-79,370,-49,347,-10,353,9,349,36,355,57,353,134,400,209,425,345,482,541,506,544,580,-535,580);
+ shape('#dc855a',-485,517,-309,467,-236,432,-130,389,-78,369,-49,347,-90,396,-140,401,-106,394,-214,436,-250,443);
+ for(let j=0;j<56;j++){
+  let x=rnd()*105-61,y=356+Math.abs(x)*.15,l=x*4+rnd()*67-40;
+  shape(j%3?'#442f5140':'#fda16970',x,y,x+l*.38,426,x+l,506,x+l*.32-11,423)
+ }
+ shape('#ed9865',-49,347,-11,353,8,349,-8,357,-41,354,-66,369);
+ ctx.restore();
+ ridge('#95555b',530,26,3);ridge('#714655',550,36,1);
+ rect(wash(545,692,'#ffb86d','#c17865','#66566a'),0,545,W,152);
+ for(let j=0;j<260;j++){
+  let x=rnd()*W,y=547+rnd()*110;
+  rect(Math.abs(x-sun)<67*rnd()?'#fff2af':'#ffd19260',x,y,rnd()*44,1+rnd()*2)
+ }
+ function ship(x,y,size){ctx.save();ctx.translate(x,y);ctx.scale(size,size);shape('#493048',-27,-7,25,-5,18,0,-18,-1);rect('#503044',-1,-48,2,43);shape('#fff2bd',-2,-44,-23,-10,-3,-13);shape('#c85f38',2,-34,17,-12,3,-10);ctx.restore()}
+ ship(sun*.59,581,.68);ship(sun*1.11,555,.32);
+ function tree(x,y,h,tone){
+  rect(tone,x-h*.016,y-h*.83,h*.032,h*.86);
+  shape(tone,x,y-h,x+h*.05,y-h*.64,x+h*.065,y-h*.31,x+h*.025,y-h*.16,x-h*.04,y-h*.14,x-h*.069,y-h*.36,x-h*.04,y-h*.77)
+  for(let i=0;i<27;i++){let p=rnd()*.72;oval(tone,x+(rnd()-.5)*h*.08*p,y-h*(.91-p),h*(.018+.04*Math.sin(3.7*p)),h*.06)}
+ }
+ const {sin,cos}=Math;
+ const small=W<852,tx=W*.658,T=Math.min(1.12,W/1090),floor=551;
+ // A raised terrace rests on the hillside. The roofline of the lower street is drawn last.
+ shape('#794149',W*.256,603,W*.318,591,W*.345,581,W*.383,578,W*.422,568,tx-111*T,539,tx+126*T,534,W,505,W,730,W*.20,720);
+ for(let j=0;j<37;j++){
+  const x=(.42+rnd()*.58)*W;
+  tree(x,576+rnd()*16,39+36*rnd(),'#603442')
+ }
+ ctx.save();ctx.translate(tx,floor);ctx.scale(T,T);
+ const shadow='#502737',red='#a73f30',sand='#ffd081',light='#ffe6a1';
+ rect('#8b4040',-119,0,234,300);rect('#542838',-119,5,234,10);
+ for(let p=-112;p<104;p+=31){
+  rect('#66333b',p,15,27,128);
+  rect('#aa5141',p,15,5,128);rect(shadow,p+4,28,23,112);oval(shadow,p+15,28,11.5)
+ }
+ rect('#4c2636',-72,-64,144,62);rect('#6e3035',-59,-55,118,48);
+ rect('#352237',-17,-42,34,42);rect('#ce703b',-19,-45,38,3);
+ for(let i=0;i<6;i++){
+  const x=i*29-72.5;
+  shape('#db854a',x-4,-65,x+4,-65,x+5,-7,x-5,-7);
+  shape(light,x-4,-62,x+1,-62,x+2,-7,x-5,-7);
+  rect('#a7563d',x-2,-61,1,53);rect(sand,x-6,-67,12,6);rect(light,x-7,-67,14,2);rect('#dc8743',x-7,-8,14,4)
+ }
+ rect(red,-84,-76,168,10);rect(sand,-85,-75,170,3);rect(light,-87,-68,174,2);
+ for(let x=-81;x<83;x+=7)rect('#ffb660',x,-72,3,3);
+ shape('#e07139',-94,-76,0,-112,94,-76);shape('#ffefab',-91,-75,0,-110,91,-75);shape('#9c3a31',-69,-78,0,-104,69,-78);
+ shape('#732d35',-90,-77,0,-114,94,-77,0,-109);oval('#fdb159',0,-91,7);
+ rect('#d2763c',-91,-5,182,6);rect(sand,-96,0,192,5);
+ for(let i=0;i<11;i++){
+  rect('#9c4732',-68-3*i,5+i*3.7,136+6*i,4);
+  rect('#ef9550',-68-3*i,5+i*3.7,136+6*i,1.7)
+ }
+ rect('#71323c',-121,46,242,64);rect('#c16740',-128,43,256,4);
+ ctx.restore();
+ for(let j=0;j<3;j++)for(let x=W*(.45-.031*j);x<W;){
+  let base=584-(x/W-.55)*75+17*j+rnd()*18,b=(27+rnd()*54)*Math.min(1.16,W/840);
+  const inFront=Math.abs(x+b/2-tx)<103*T+b/2;
+  let y=inFront?Math.max(base,floor+Math.max(62*T,23)+rnd()*13):base;
+  if(!inFront&&rnd()<.24)tree(x,y+14,43+rnd()*73,'#483241');
+  rect(['#cb6840','#9e4b3b','#753442'][j],x,y,b,79);rect('#ffab56',x,y,b*.24,66);
+  shape('#ac3b2b',x-2,y,x+b*.2,y-13,x+b*.86,y-12,x+b+3,y+2);
+  shape('#ffb162',x-2,y,x+b*.2,y-13,x+b*.39,y);
+  for(let i=1;i<4;i++)rect('#452336',x+i*b*.24,y+6,b*.064,7);x+=b
+ }
+ function block(x,y,b,h){
+  rect('#412939',x,y,b,h);rect('#d86d3c',x,y,b*.15,h);
+  rect('#8d4140',x,y+6,b,4);rect('#ffb75d',x-2,y-4,b+5,5);
+  for(let a=x+b*.26;a<x+b-5;a+=14)rect('#241f30',a,y+17,5,11)
+ }
+ block(.425*W,621,.59*W,110);
+ for(let j=0;j<4;j++)block((.448+j*.111)*W,589+rnd()*10,Math.min(48,W*.05),142)
+ const gate=W*.905,r=Math.min(41,W*.044);
+ block(gate-2.15*r,557,4.3*r,167);
+ oval('#dd703f',gate,615,1.33*r);rect('#dd703f',gate-1.33*r,615,2.66*r,90);
+ oval('#151929',gate,615,r);rect('#151929',gate-r,615,r*2,100);
+ for(let i=1;i<13;i++){
+  const a=Math.PI*(1+i/13);
+  shape('#884038',gate+r*cos(a),615+r*sin(a),gate+1.34*r*cos(a-.015),615+1.34*r*sin(a-.015),gate+1.34*r*cos(a+.015),615+1.34*r*sin(a+.015))
+ }
+ shape('#492b36',gate-2.5*r,553,gate-1.43*r,538,gate+1.43*r,538,gate+2.5*r,553);
+ for(let a of [.418,.442,.528,.798,.815,.995])tree(a*W,657,(101+rnd()*106)*(small?.71:1),'#202136');
+ shape('#383043',0,590,W*.32,675,W*.42,654,W*.86,633,W,660,W,714,0,714);
+ shape(wash(621,710,'#dd8050','#ffb552','#ac4929'),0,689,W*.31,674,W*.51,653,gate,650,W,643,W,720,0,720);
+ const gravel=document.createElement("canvas");gravel.width=Math.round(W);gravel.height=26;const pen=gravel.getContext('2d');
+ for(let i=0;i<W*.24;i++){pen.fillStyle=i%2?'#64344177':'#fff2b373';pen.fillRect(rnd()*W,rnd()*24,rnd()*21,1+rnd()*1.8)}
+ for(let i=0;i<W*.045;i++){const x=rnd()*W;pen.fillStyle=ink;pen.beginPath();pen.moveTo(x-6,26);pen.lineTo(x,26-rnd()*7);pen.lineTo(x+6,26);pen.fill()}
+ const road=boot.querySelector('.gravel');road.style.backgroundImage='url('+gravel.toDataURL()+')';road.style.animationDuration=Math.max(2,w/Math.max(32,Math.min(h*.097,w*.117)))+'s';
+ tree(W*.127,688,308,'#262438');tree(W*.168,688,228,'#322837');
+ ctx.save();ctx.scale(Math.min(W/1350,1.2),1);
+ shape(ink,-5,712,16,508,44,361,18,304,-5,279,1,206,64,313,114,272,77,330,167,301,229,270,221,280,103,347,79,373,38,542,53,707);
+ for(let j=0;j<120;j++){
+  let x=rnd()*263,y=203+x*.11+Math.pow((x-105)/152,2)*49+rnd()*48;
+  oval(j%3?ink:'#1c2634',x,y,25+rnd()*52,14+rnd()*21)
+ }
+ for(let j=0;j<980;j++){let x=rnd()*290;oval(ink,x,217+Math.pow((x-119)/167,2)*58+rnd()*43,4+rnd()*12,2+rnd()*6)}
+ for(let j=0;j<72;j++)oval(ink,rnd()*168,696-rnd()*36,rnd()*34,14);
+ ctx.restore();
+ rect(wash(700,900,ink,'#0a1422'),0,701,W,200);
+
+ const tex=document.createElement('canvas');tex.width=tex.height=168;
+ const t=tex.getContext('2d'),d=t.createImageData(168,168);
+ for(let i=0;i<d.data.length;i+=4){d.data[i]=d.data[i+1]=d.data[i+2]=rnd()<.5?255:0;d.data[i+3]=rnd()*16}
+ t.putImageData(d,0,0);rect(ctx.createPattern(tex,'repeat'),0,0,W,900);
+}
+paint();addEventListener('resize',paint)
+})();
+</script>
+</body></html>
