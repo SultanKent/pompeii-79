@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сады и палестра · Помпеи 79</title>
+<meta name="description" content="Сравните 24 места до и после реконструкции. Перейдите в сад Геркулеса, виноградник или Большую палестру в игре «Помпеи 79».">
+<meta name="theme-color" content="#101f20"><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;--paper:#fbf3e3;--gold:#f5cd8a;--ink:#102121;--line:rgba(249,225,172,.22);--soft:#bfcdc8;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--paper);background:radial-gradient(55% 90% at 94% 19%,#214039 0%,transparent 94%),linear-gradient(12deg,#0c181a,#112523 72%);font-family:Segoe UI,Arial,sans-serif;min-height:100vh;line-height:1.45}
+a{color:inherit;text-decoration:none}
+button{font:inherit;border:0;cursor:pointer;color:inherit;background:none;padding:0}
+button,a,input{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #fff1ac;outline-offset:4px}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+header,main{width:min(94%,1790px);margin:auto}
+header,.brand,nav,nav a,.counter,.navbtn,.play,.actions,.thumbnav,.track,.label,.upper,.modes,.note a,.shelfhead,.cap,.small,.badge{display:flex;align-items:center}
+header{height:84px;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{gap:12px}
+.seal{width:45px;height:45px;color:var(--gold)}
+.brand span{font:600 22px/1 var(--serif);letter-spacing:.1em}
+.brand i{font-weight:400;color:var(--gold)}
+.brand small{display:block;margin-top:6px;font:600 9px/1.1 Segoe UI,sans-serif;letter-spacing:.41em}
+nav{gap:clamp(18px,3vw,52px);font-size:14px;color:#e6e2d4}
+nav a{gap:8px}
+nav a:hover,.source:hover,.archive:hover,.navbtn:hover{color:var(--gold)}
+nav svg{width:18px;height:18px}
+nav .back{color:var(--gold)}
+main{padding:clamp(20px,3.5vh,42px) 0 32px}
+.scene{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,24%,440px);align-items:stretch;gap:clamp(24px,3vw,57px)}
+.viewer{min-width:0}
+.viewport{position:relative;isolation:isolate;aspect-ratio:16/9;overflow:hidden;background:#10201e;box-shadow:0 16px 38px #07140f40;border-radius:3px;--reveal:32%}
+.pictures,.pictures img,#slide{position:absolute;inset:0;width:100%;height:100%;user-select:none}
+.pictures{pointer-events:none}
+.pictures img{display:block;object-fit:cover}
+#old{clip-path:inset(0 calc(100% - var(--reveal)) 0 0)}
+.divider{background:#fff2cb;position:absolute;left:var(--reveal);height:100%;width:2px;margin-left:-1px;box-shadow:0 0 6px #182a2573;pointer-events:none}
+.handle{position:absolute;left:50%;top:50%;width:47px;height:47px;display:grid;place-items:center;transform:translate(-50%,-50%);color:#312e21;background:#ffefcc;border-radius:50%;box-shadow:0 3px 18px #13161142}
+.handle svg{width:29px;height:19px;stroke-width:2}
+#slide{display:block;appearance:none;-webkit-appearance:none;margin:0;border:0;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:2}
+#slide::-webkit-slider-thumb{width:1px;height:64px;-webkit-appearance:none;appearance:none}
+#slide::-moz-range-thumb{width:1px;height:64px;border:0}
+#slide:focus-visible~.divider .handle{outline:3px solid #244535;outline-offset:2px}
+.viewport:has(#slide:focus-visible){outline:2px solid var(--gold);outline-offset:3px}
+.badge{position:absolute;top:18px;gap:7px;font-size:13px;font-weight:600;color:#fbf7ed;padding:6px 11px;border-radius:3px;background:#13201edb;pointer-events:none}
+.badge i{font:normal 13px/1 Georgia;color:#e6d4b5}
+#previous{left:17px}
+#current{right:17px;background:#25392ddd}
+.single .divider{display:none}
+.solo .handle{opacity:0}
+.actions{margin-top:16px;gap:10px;justify-content:space-between;color:var(--soft)}
+.modes{border:1px solid var(--line);border-radius:4px}
+.modes button{font-size:14px;height:38px;padding:0 16px;white-space:nowrap}
+.modes button+button{border-left:1px solid var(--line)}
+.modes button[aria-pressed=true]{background:#e8c98c;color:#152224;font-weight:600}
+.modes button:hover:not([aria-pressed=true]),.expand:hover{background:#ffffff0d;color:var(--paper)}
+.expand{display:grid;place-items:center;border:1px solid var(--line);width:40px;height:40px;border-radius:4px}
+.expand svg{width:19px;height:19px}
+.tip{font-size:14px;color:#acbfb8}
+.note{display:flex;flex-direction:column;position:relative;min-width:0}
+.upper{justify-content:space-between;gap:16px}
+h1,h2,p{margin:0}
+h1{font:400 clamp(23px,1.9vw,35px)/1.1 var(--serif)}
+.small{color:var(--gold);gap:8px;font-size:13px;letter-spacing:.09em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.small span{color:var(--soft)}
+.ornament{flex:1;display:flex;max-height:159px;min-height:59px;align-items:center;margin:12px 0 18px;overflow:hidden;position:relative;color:var(--gold)}
+.ornament:after{content:"";height:1px;background:linear-gradient(to right,#d4b57999,transparent);width:61%}
+.branch{height:100%;width:48%;max-height:123px;max-width:188px;stroke-width:1.7}
+.cap{gap:8px;color:var(--gold);font-size:12px;letter-spacing:.105em;font-weight:600;text-transform:uppercase}
+h2{font:400 clamp(35px,3.2vw,55px)/1.045 var(--serif);text-wrap:balance;letter-spacing:-.025em;padding:12px 0 14px}
+#description{font-size:clamp(16px,1.22vw,20px);line-height:1.53;color:#d9e3db;max-width:43ch;text-wrap:pretty}
+.note a{gap:9px;width:fit-content}
+.source{font-size:14px;color:var(--soft);margin:14px 0 auto}
+.source span{text-decoration:underline;text-decoration-color:#9ba99e6e;text-underline-offset:4px}
+.source svg{height:14px;width:14px}
+.play{background:var(--gold);color:#172c28;border-radius:4px;padding:15px 23px;justify-content:space-between;transition:background .16s,transform .16s;font-weight:650;font-size:16px;margin-top:25px}
+a.play{width:100%}
+.play:hover{background:#ffe1a5;transform:translateY(-2px)}
+.play svg{height:22px;width:23px;stroke-width:1.9}
+.shelf{margin-top:clamp(19px,3.5vh,46px);padding-top:19px;border-top:1px solid var(--line)}
+.shelfhead{justify-content:space-between;gap:12px}
+.shelf h3{font:400 23px var(--serif);margin:0}
+.thumbnav{gap:9px}
+.navbtn{border:1px solid var(--line);border-radius:50%;justify-content:center;width:41px;height:41px;color:#ffedc5}
+.navbtn:hover{border-color:var(--gold);background:#fff2cc0b}
+.navbtn svg{width:19px;height:19px}
+.track{gap:14px;margin:10px -3px 0;padding:4px 3px 9px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#8e856644 transparent;scroll-snap-type:x proximity;overscroll-behavior-inline:contain}
+.thumb{text-align:left;align-self:stretch;position:relative;flex:none;scroll-snap-align:start;width:clamp(138px,12vw,204px)}
+.thumb img{display:block;aspect-ratio:16/9;width:100%;object-fit:cover;outline:2px solid transparent;outline-offset:2px;border-radius:2px;opacity:.79}
+.thumb:hover img,.thumb[aria-current] img{opacity:1}
+.thumb[aria-current] img{outline-color:var(--gold)}
+.thumb span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;margin-top:8px;color:#c4d2c9}
+.thumb[aria-current] span{color:var(--gold)}
+.thumb i{position:absolute;top:6px;left:6px;font:normal 12px/1.2 Segoe UI,sans-serif;color:#fff9ec;background:#0a1617c9;padding:2px 6px;border-radius:2px}
+footer{color:var(--soft);display:flex;gap:13px 30px;flex-wrap:wrap;font-size:13px;margin-top:18px}
+footer a:hover{color:var(--gold)}
+footer span{margin-right:auto}
+#err{padding:14px;border-left:2px solid var(--gold)}
+body.focused{overflow:hidden}
+body.focused .viewer{position:fixed;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;background:#071112}
+body.focused .viewport,body.focused .actions{width:min(100%,calc((100dvh - 102px) * 16 / 9))}
+body.focused .actions{justify-content:space-between}
+@media(min-width:1100px) and (max-height:790px){header{height:66px}.ornament{max-height:84px}main{padding-top:21px}.shelf{margin-top:20px;padding-top:12px}h2{font-size:38px}.thumb{width:148px}}
+@media(max-width:1100px){
+ .scene{gap:22px;grid-template-columns:minmax(0,1fr) 283px}.ornament{min-height:38px;max-height:55px;margin:8px 0 11px}
+ h1{font-size:21px}h2{font-size:32px}.tip{display:none}#description{font-size:15.5px}.play{margin-top:18px;font-size:15px;padding:13px 17px}.cap{font-size:11px}
+}
+@media(max-width:925px){
+ header{height:70px}.brand span{font-size:18px}.seal{width:39px;height:39px}.brand small{font-size:7px}nav{font-size:13px;gap:18px}
+ .scene{display:flex;flex-direction:column;gap:16px}
+ .note{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,30%);gap:0 22px;align-items:center}
+ .ornament{display:none}.upper{grid-row:1;grid-column:1/-1;margin-bottom:15px}
+ h1{font-size:22px}.cap{grid-row:2;grid-column:1}.play{grid-row:2/4;grid-column:2;margin:0}h2{grid-row:3;grid-column:1}
+ #description{grid-row:4;grid-column:1/-1;max-width:68ch}.source{grid-row:5;grid-column:1/-1}.tip{display:block}.shelf{padding-top:15px;margin-top:25px}
+}
+@media(max-width:630px){
+ header,main{width:92%}header{height:62px}.brand{gap:7px}.brand span{font-size:15px}.brand small{font-size:6.5px;letter-spacing:.32em}.seal{width:34px;height:34px}
+ nav .earlier,header nav svg,.tip{display:none}nav{gap:16px}nav a{font-size:13px;min-height:39px}
+ main{padding:14px 0 20px}
+ .scene{gap:15px}.viewer{margin:0 -4.35%}.viewport{border-radius:0;box-shadow:none}.actions{margin:12px 4% 0}
+ .modes button{padding:0 13px;font-size:14px;height:39px}.handle{width:37px;height:37px}.handle svg{width:22px}.badge{font-size:12px;top:9px;gap:4px;padding:4px 8px}.badge i{font-size:11px}
+ #previous{left:9px}#current{right:9px}.note{display:flex;flex-direction:column;align-items:flex-start}
+ .upper{width:100%;padding-top:12px;margin-bottom:15px;border-top:1px solid var(--line)}h1{font-size:18px}
+ h2{font-size:33px;padding:6px 0 9px}.source{font-size:13px;margin-top:9px}
+ .play{margin-top:17px;font-size:16px}.shelf{margin-top:20px;padding-top:14px}.shelf h3{font-size:21px}.thumb{width:132px}
+ .track{gap:12px}.thumb span{font-size:13px}.thumbnav{gap:8px}footer{margin:14px 0 0;gap:12px}
+ .small{font-size:12px}.cap{font-size:11px}body.focused .viewer{margin:0}
+}
+@media(max-width:362px){nav{gap:10px}.brand span{font-size:13px}.seal{width:30px;height:30px}.modes button{font-size:12px;padding:0 11px}.badge i{display:none}body.focused .expand{width:34px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style><script defer src="./assets/reference69.js?v=58.0"></script><style>html{overflow-x:hidden}body article *{overflow-wrap:anywhere;min-width:0}body svg{max-width:100%}.lang69{z-index:10000;display:flex;position:fixed;bottom:8px;left:10px;background:#1f211ff2;border:1px solid #f1e4c145;gap:0;padding:2px;border-radius:1.5rem}.lang69 button[data-language69]{font:600 14px/1 system-ui,sans-serif;display:inline-flex;align-items:center;justify-content:center;padding:0;min-width:37px;height:33px;color:#fff8f1;background:transparent;border:0;border-radius:2rem;cursor:pointer}.lang69 button[data-language69][aria-pressed=true]{color:#241813;background:#f0dcaf}</style></head>
+<body>
+<header>
+ <a class="brand" href="./" aria-label="Помпеи 79. В игру">
+ <svg class="seal" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25"/><circle cx="26" cy="26" r="21" stroke-dasharray="1 3"/><path d="M9 22 26 13 43 22ZM12 25H40M15 29V36M22 29V36M30 29V36M37 29V36M12 39H40"/></svg>
+ <span>POMPEII <i>79</i><small>BEFORE THE ASH</small></span></a>
+ <nav aria-label="Город">
+  <a class="earlier" href="./arena.html">Арена и сады</a>
+  <a href="./credits.html#horti61"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4Q7 2 12 5Q17 2 22 4V20Q17 18 12 21Q7 18 2 20ZM12 5V21"/></svg>Источники</a>
+  <a class="back" href="./">В игру<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M14 5 21 12 14 19"/></svg></a>
+ </nav>
+</header>
+<main>
+<div class="scene">
+ <section class="viewer" id="viewer" aria-label="Сравнение двух версий игры">
+  <div class="viewport" id="photo">
+   <div class="pictures" id="pictures"></div>
+   <input type="range" id="slide" max="100" min="0" value="32" aria-label="Доля предыдущей версии слева">
+   <div class="divider"><span class="handle"><svg aria-hidden="true" viewBox="0 0 34 24"><path d="M11 5 4 12 11 19M23 5 30 12 23 19"/></svg></span></div>
+   <div id="previous" class="badge">Было <i>53.1</i></div><div id="current" class="badge">Сейчас <i>53.2</i></div>
+  </div>
+  <div class="actions">
+   <div class="modes" role="group" aria-label="Показать">
+    <button data-show="100" aria-pressed="false">Было</button>
+    <button data-show="50" aria-pressed="true">Сравнить</button>
+    <button data-show="0" aria-pressed="false">Сейчас</button>
+   </div>
+   <span class="tip">Потяните за разделитель</span>
+   <button class="expand" id="expand" aria-controls="viewer" aria-expanded="false" aria-label="Развернуть снимки"><svg aria-hidden="true" viewBox="0 0 24 24"><path id="expandShape" d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+  </div>
+  <p id="err" role="alert" hidden>Не удалось открыть снимок. <button id="retry">Загрузить ещё раз</button></p>
+ </section>
+ <section class="note" aria-label="Об этом месте">
+  <div class="upper"><h1>Сады и палестра</h1><div class="small"><b id="number">01</b><span>/ 24</span></div></div>
+  <div class="ornament" aria-hidden="true">
+   <svg class="branch" viewBox="0 0 185 117" preserveAspectRatio="xMinYMid meet">
+    <g stroke="#e6ba78" fill="#d4b57a" fill-opacity=".038" stroke-linejoin="round">
+     <path d="M12 104Q50 78 84 67Q119 57 148 27M70 71Q93 56 96 31M92 64Q115 68 135 62M44 85Q49 76 56 64"/>
+     <path d="M136 38Q145 15 175 9Q164 32 136 38M119 52Q114 28 136 12Q135 35 119 52M114 56Q142 36 163 49Q134 62 114 56M94 42Q88 22 109 3Q111 23 94 42M84 62Q65 46 74 15Q91 35 84 62M53 69Q45 47 65 32Q65 52 53 69M46 81Q27 74 23 45Q44 53 46 81M37 90Q21 76 5 78Q14 93 37 90M49 83Q70 84 83 102Q61 101 49 83M79 69Q103 67 122 89Q94 89 79 69M128 64Q151 55 176 70Q145 77 128 64"/>
+     <g stroke-width=".88" opacity=".78"><path d="M141 35 168 14M119 49Q124 35 132 18M120 55Q140 47 156 49M96 38 107 10M83 58Q78 31 75 23M53 67 63 37M46 80 28 51M35 89 10 81M52 85 77 99M85 71 116 86M131 64 169 69"/></g>
+     <g fill="#eeb661" fill-opacity=".2" stroke-width="1.4"><ellipse cx="68" cy="62" rx="5" ry="8" transform="rotate(31 68 62)"/><ellipse cx="60" cy="70" rx="4" ry="6" transform="rotate(-18 60 70)"/><ellipse cx="107" cy="43" rx="5" ry="8" transform="rotate(24 107 43)"/><ellipse cx="126" cy="73" rx="7" ry="4.5" transform="rotate(35 126 73)"/></g>
+    </g>
+   </svg>
+  </div>
+  <div class="cap" id="place"></div>
+  <h2 id="title" aria-live="polite"></h2>
+  <p id="description"></p>
+  <a id="source" class="source" href="./credits.html#horti61" target="_blank" rel="noopener noreferrer"><span id="ref"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M6 5H15V14"/></svg></a>
+  <a class="play" id="go" href="./?start=flos">Войти в это место<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M14 5 21 12 14 19"/></svg></a>
+ </section>
+</div>
+<nav class="shelf" aria-label="Все виды" style="display:block">
+ <div class="shelfhead">
+  <h3>Выберите ракурс</h3>
+  <div class="thumbnav"><button id="prev" class="navbtn" aria-label="Предыдущий ракурс"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M11 5 4 12 11 19"/></svg></button>
+  <button id="next" class="navbtn" aria-label="Следующий ракурс"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20M13 5 20 12 13 19"/></svg></button></div>
+ </div>
+ <div id="rail" class="track"></div>
+</nav>
+<footer><span>Кадры из игры · одна точка съёмки в двух версиях</span><a href="./portici60.html#plan">План палестры ↗</a><a href="./portici60.html">Архив 53.1 ↗</a><a href="./plans52.html">О реконструкции ↗</a></footer>
+</main>
+<noscript>Для сравнения снимков включите JavaScript в браузере.</noscript>
+<script>
+'use strict';
+const views=[{"key":"flos","place":"Сад Геркулеса","addr":"II.8.6","title":"Вдоль грядок","txt":"На соседних грядках белые лилии отбрасывают тени на поднятую землю. Между ними видны низкие фиалки. Расположение цветов и одновременное цветение условны.","ref":"flowers","order":0,"src":["Путеводитель парка, с. 37","https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=37"]},{"key":"lilium","place":"Сад Геркулеса","addr":"II.8.6","title":"Лилии","txt":"У каждого цветка шесть отогнутых долей околоцветника. Поверните камеру к стене, чтобы увидеть боковые бутоны в контровом свете.","ref":"flowers","order":1,"src":["Путеводитель парка, с. 37","https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=37"]},{"key":"viola","place":"Сад Геркулеса","addr":"II.8.6","title":"Фиалки у земли","txt":"У стеблей лилий растут фиалки с округлыми листьями. План сада известен лучше, чем точный состав этих грядок.","ref":"uncertain","order":2,"src":["О трактовке пыльцы","https://orca.cardiff.ac.uk/id/eprint/169889/3/A%20thorn%20in%20the%20flesh_Clean%20%281%29.pdf#page=16"]},{"key":"vinea","place":"Виноградник у амфитеатра","addr":"II.5.2","title":"Ряды лоз","txt":"Опоры и ряды лоз опираются на данные раскопок виноградника. Форму листьев, цвет ягод и густоту кроны мы выбрали для игры.","ref":"vine","order":3,"src":["Раскопки виноградника","https://roman-gardens.github.io/id/0f38629b65/"]},{"key":"uva","place":"Сад беглецов","addr":"I.21.2","title":"Под виноградом","txt":"Поднимите взгляд. Побеги огибают перекладины, гроздья свисают ниже листьев. Конструкция навеса здесь предполагаемая.","ref":"garden","order":4,"src":["Сад беглецов","https://pompeiisites.org/e-journal-degli-scavi-di-pompei/un-medico-nellorto-dei-fuggiaschi-a-pompei-esami-radiografici-e-ricostruzione-archeologica/"]},{"key":"arbor","place":"Сад беглецов","addr":"I.21.2","title":"У стены сада","txt":"Ствол делится у основания кроны. Свет проходит между ветками и по-разному окрашивает верхнюю и нижнюю стороны листьев.","ref":"garden","order":5,"src":["Сад беглецов","https://pompeiisites.org/e-journal-degli-scavi-di-pompei/un-medico-nellorto-dei-fuggiaschi-a-pompei-esami-radiografici-e-ricostruzione-archeologica/"]},{"key":"palmes","place":"Условный квартал","addr":"","title":"Побеги на опорах","txt":"Лист держится на черешке, изгибается вдоль жилки и сильнее колышется у края. Посадки в этом квартале придуманы для реконструкции.","ref":null,"order":6},{"key":"olea","place":"Владения Юлии Феликс","addr":"II.4.3","title":"Серебристая листва","txt":"У оливы изогнутый ствол и узкие листья. При обходе светлые изнанки сменяются зелёными верхушками. Вид и место дерева предположительны.","ref":"site","order":7,"src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"key":"poma","place":"Дом с цилиндрическими колоннами","addr":"I.16.2","title":"Плодовый двор","txt":"У дерева низкая развилка, тонкие боковые побеги и мелкие плоды. Внешний вид дерева в этом дворе реконструирован условно.","ref":"site","order":8,"src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"key":"virgo","place":"Дом корабля «Европа»","addr":"I.15.3","title":"Междурядье","txt":"Узкие полосы почвы приподняты над землёй. По краям есть бороздки, трава и промежутки для прохода. Детали посадок условны.","ref":"site","order":9,"src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"key":"cupressus","place":"Условный квартал","addr":"","title":"Кипарисы","txt":"Ветви идут вверх по спирали и становятся короче к вершине. С земли хорошо видны корни и просветы на фоне неба.","ref":null,"order":10},{"key":"rosa","place":"Дом Фавна","addr":"VI.12.2","title":"Цветущий куст","txt":"Загляните под ветви. У цветов есть чашечки из лепестков и выпуклые сердцевины. Расположение куста и окраска цветов условны.","ref":"site","order":11,"src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"key":"salvia","place":"Условный квартал","addr":"","title":"Травы в цвету","txt":"Мелкие соцветия сидят на разных уровнях вдоль стебля. Ветер наклоняет их в том же направлении, что и соседние ветви.","ref":null,"order":12},{"key":"papaver","place":"Условный квартал","addr":"","title":"Маки у дорожки","txt":"В одной посадке собраны раскрытые цветки, бутоны и пучки узких листьев. Цветник в этом месте представляет собой художественное предположение.","ref":null,"order":13},{"key":"holus","place":"Жилой дом","addr":"VI.6.1","title":"Огород","txt":"Посмотрите на края грядки. Небольшие розетки выходят из почвы на разной высоте, на широких листьях проступают жилки. Огород здесь условный.","ref":"site","order":14,"src":["Планы и адреса P-LOD","https://p-lod.org/"]},{"key":"hedera","place":"Улица Помпей","addr":"","title":"Зелень у двери","txt":"Плети тянутся вверх вдоль деревянной опоры. У основания в ящике растут цветущие травы. Это один из условных вариантов уличных посадок.","ref":null,"order":15},{"key":"ripa","place":"За городской стеной","addr":"","title":"Край дороги","txt":"На склоне растут пучки сухой травы и низкие кусты. Это пейзажная реконструкция за границами подробного плана.","ref":null,"order":16},{"key":"nemus","place":"Большая палестра","addr":"II.7","title":"В тени платанов","txt":"На трёх сторонах двора тянутся два ряда платанов. Места посадок известны по пустотам от корней. Разветвление стволов реконструировано для игры.","ref":"plane","order":17,"src":["Платаны и размеры бассейна","https://roman-gardens.github.io/id/49e4c2d1b1/"]},{"key":"frons","place":"Большая палестра","addr":"II.7","title":"Свод из ветвей","txt":"Посмотрите вверх вдоль западного портика. Ветви расходятся от нескольких крупных развилок, а сквозь кроны видно небо.","ref":"plane","order":18,"src":["Платаны и размеры бассейна","https://roman-gardens.github.io/id/49e4c2d1b1/"]},{"key":"cortex","place":"Большая палестра","addr":"II.7","title":"У основания ствола","txt":"Кора платана сходит пятнами разного цвета. У корней лежат опавшие листья. Эти мелкие детали восстановлены по аналогии.","ref":"plane","order":19,"src":["Платаны и размеры бассейна","https://roman-gardens.github.io/id/49e4c2d1b1/"]},{"key":"campus61","place":"Большая палестра","addr":"II.7","title":"Два ряда деревьев","txt":"Крытые галереи шли с трёх сторон. Двор между ними оставался под открытым небом. На четвёртой стороне стояла высокая стена с воротами.","ref":"park","order":20,"src":["Путеводитель парка, с. 35","https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=35"]},{"key":"gradus","place":"Большая палестра","addr":"II.7","title":"Западный спуск","txt":"Три ступени тянутся вдоль западной стороны бассейна. Отсюда можно спуститься и пройти по дну. Глубина возрастает примерно с 1 до 2,6 м.","ref":"slope","order":21,"src":["Западная лестница и уклон","https://publications.topoi.org/publication/48070/"]},{"key":"alveus","place":"Большая палестра","addr":"II.7","title":"Сухая чаша","txt":"В отчёте о раскопках сказано, что при извержении бассейн был сухим. На этом месте теперь видны облицовка и уклон дна.","ref":"basin","order":22,"src":["Архивные снимки бассейна","https://www.pompeiiinpictures.eu/R2/2%2007%2003.htm"]},{"key":"aqua61","place":"Большая палестра","addr":"II.7","title":"Подача воды","txt":"В северо-западном углу находился водовод. Ко времени извержения подачу воды уже разобрали. Очертания и отделка канала в игре условны.","ref":"basin","order":23,"src":["Архивные снимки бассейна","https://www.pompeiiinpictures.eu/R2/2%2007%2003.htm"]}];
+const $=id=>document.getElementById(id),range=$('slide'),rail=$('rail'),go=$('go'),frame=$('photo'),modes=Array.from(document.querySelectorAll('[data-show]'));
+const keyFromUrl=()=>Math.max(0,views.findIndex(v=>v.key===location.hash.slice(1)));
+const two=n=>String(n).padStart(2,'0'),file=(v,c)=>'./viridia61/'+v.key+'-'+c+'.webp';
+let index=-1,stamp=0;
+function compare(x){
+ const value=Number(x);
+ range.value=value;
+ range.setAttribute('aria-valuetext','Слева было '+value+'%, справа сейчас '+(100-value)+'%');
+ frame.style.setProperty('--reveal',value+'%');
+ frame.classList.toggle('single',value===100||value===0);
+ $('previous').hidden=value<(innerWidth>900?17:25);
+ $('current').hidden=value>(innerWidth>900?83:75);
+ const pick=value===0?0:value===100?100:50;
+ for(const b of modes)b.setAttribute('aria-pressed',Number(b.dataset.show)===pick)
+}
+range.addEventListener('input',()=>compare(range.value));
+for(const b of modes)b.onclick=()=>compare(b.dataset.show);
+for(const [i,v] of views.entries()){
+ const button=document.createElement('button'),thumb=new Image(),tag=document.createElement('i'),name=document.createElement('span');
+ button.type='button';button.className='thumb';button.title=v.place+' · '+v.title;
+ button.setAttribute('aria-label',two(i+1)+' · '+button.title);
+ thumb.src=file(v,'s');thumb.width=240;thumb.height=135;thumb.style.height='auto';thumb.loading=i<8?'eager':'lazy';thumb.alt='';
+ name.textContent=v.title;tag.textContent=two(i+1);
+ button.append(thumb,tag,name);button.onclick=()=>show(i,true);
+ rail.appendChild(button)
+}
+const small=()=>matchMedia('(max-width:925px)').matches;
+function centre(i){
+ const btn=rail.children[i];
+ const x=btn.getBoundingClientRect().left-rail.getBoundingClientRect().left;
+ if(x<1||x+btn.offsetWidth+1>rail.offsetWidth)
+   rail.scrollTo({left:Math.max(0,rail.scrollLeft+x-(rail.offsetWidth-btn.offsetWidth)/2),behavior:'instant'})
+}
+function request(v,c,alt){
+ const image=new Image();
+ image.alt=alt+' · '+v.place+' · '+v.title;
+ image.id=c==='a'?'old':'now';image.width=1440;image.height=810;
+ image.decoding='async';image.fetchPriority='high';image.src=file(v,c);
+ return image.decode().then(()=>image)
+}
+async function show(i,byHand=false){
+ i=(views.length+i)%views.length;
+ const token=++stamp,item=views[i];
+ index=i;
+ for(const [j,b] of Array.from(rail.children).entries()){
+  if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')
+ }
+ centre(i);
+ if(byHand){
+   history.replaceState(null,'','#'+item.key);
+   if(small()&&scrollY>frame.offsetHeight*.26&&!document.body.classList.contains('focused'))window.scrollTo({top:0,behavior:'instant'})
+ }
+ frame.setAttribute('aria-busy','true');$('err').hidden=true;
+ try{
+  const pics=await Promise.all([request(item,'b','Сейчас'),request(item,'a','Было')]);
+  if(stamp!==token)return;
+  $('pictures').replaceChildren(...pics);
+  $('title').textContent=item.title;$('number').textContent=two(i+1);
+  $('place').textContent=item.place+(item.addr?' · '+item.addr:'');
+  $('description').textContent=item.txt;
+  $('source').href=item.src?item.src[1]:'./credits.html#horti61';
+  $('ref').textContent=item.src?item.src[0]:'Что здесь реконструировано';
+  go.href='./?start='+item.key;
+  document.title=item.title+' · Сады и палестра · Помпеи 79';
+  frame.dataset.shot=item.key
+ }catch(err){
+  if(stamp===token)$('err').hidden=false
+ }finally{
+  if(stamp===token)frame.setAttribute('aria-busy','false')
+ }
+}
+function focusView(on){
+ document.body.classList.toggle('focused',on);
+ $('expand').setAttribute('aria-expanded',on);
+ $('expand').setAttribute('aria-label',on?'Свернуть снимки':'Развернуть снимки');
+ $('expandShape').setAttribute('d',on?'M3 9H9V3M15 3V9H21M21 15H15V21M9 21V15H3':'M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15');
+ for(const e of document.querySelectorAll('header,.note,.shelf,footer'))e.inert=on
+}
+$('expand').onclick=()=>focusView(!document.body.classList.contains('focused'));
+$('retry').onclick=()=>show(index);
+$('prev').onclick=()=>show(index-1,true);$('next').onclick=()=>show(index+1,true);
+window.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&document.body.classList.contains('focused')){focusView(false);$('expand').focus();return}
+ if(e.target===range||e.metaKey||e.altKey||e.ctrlKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault();show(index+(e.key==='ArrowLeft'?-1:1),true);
+  if(e.target?.classList?.contains('thumb'))rail.children[index].focus({preventScroll:true})
+ }
+});
+window.addEventListener('resize',()=>{compare(range.value);if(index>=0)centre(index)});
+window.addEventListener('hashchange',()=>show(keyFromUrl()));
+compare(range.value);show(keyFromUrl());
+</script>
+</body></html>
